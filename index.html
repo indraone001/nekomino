@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nekomino | Cozy Cat Puzzle Game</title>
-  <meta name="description" content="Your quiet corner with sleepy cats. A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.">
+  <meta name="description" content="Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Nekomino | Cozy Cat Puzzle Game">
-  <meta property="og:description" content="Your quiet corner with sleepy cats. A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.">
+  <meta property="og:description" content="Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces.">
   <meta property="og:url" content="https://indraone001.github.io/nekomino/">
   <meta property="og:image" content="https://indraone001.github.io/nekomino/assets/feature_graphic.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nekomino | Cozy Cat Puzzle Game">
-  <meta name="twitter:description" content="Your quiet corner with sleepy cats. A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.">
+  <meta name="twitter:description" content="Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces.">
   <meta name="twitter:image" content="https://indraone001.github.io/nekomino/assets/feature_graphic.png">
   <meta name="theme-color" content="#FFF7EC">
   <link rel="icon" type="image/png" href="assets/app_icon.png">
@@ -59,17 +59,19 @@
             height="320"
             fetchpriority="high"
           >
-          <h1 id="hero-heading" class="hero-title" data-i18n="home.heroTitle">Your quiet corner with sleepy cats.</h1>
-          <p class="hero-lead" data-i18n="home.heroLead">A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.</p>
+          <h1 id="hero-heading" class="hero-title" data-i18n="home.heroTitle">Find Cozy Moments with Adorable Cats.</h1>
+          <p class="hero-lead" data-i18n="home.heroLead">Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces that make every moment feel lighter.</p>
           <div class="hero-actions">
             <a
               class="cta-primary"
               href="https://play.google.com/store/apps/details?id=com.withindra.games.nekomino"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Download Nekomino on Google Play"
               data-i18n="home.ctaPlay"
-            >Google Play</a>
-            <span class="cta-soon" aria-disabled="true" data-i18n="home.ctaSoon">App Store (Coming Soon)</span>
+              data-i18n-aria="home.ctaPlayAria"
+            >Download Now</a>
+            <span class="cta-soon" aria-disabled="true" data-i18n="home.ctaSoon">App Store &middot; Coming Soon</span>
           </div>
         </div>
 
@@ -99,7 +101,7 @@
               >
             </noscript>
           </div>
-          <p id="cat-stage-hint" class="stage-hint" aria-live="polite">Tap to wake &middot; Rub to pet</p>
+          <p id="cat-stage-hint" class="stage-hint" aria-live="polite">Tap to Wake &middot; Rub to Pet</p>
         </div>
       </div>
     </section>
@@ -108,21 +110,22 @@
 
     <section class="highlights" aria-labelledby="highlights-heading">
       <div class="container">
-        <h2 id="highlights-heading" class="highlights-heading" data-i18n="home.highlightsHeading">Made to unwind</h2>
+        <p class="section-eyebrow" data-i18n="home.highlightsEyebrow">Made to Unwind</p>
+        <h2 id="highlights-heading" class="highlights-heading" data-i18n="home.highlightsHeading">Made to Brighten Your Downtime</h2>
         <div class="highlights-grid">
           <article class="highlight-card">
-            <h3 data-i18n="home.card1Title">Zero Stress, All Cozy</h3>
-            <p data-i18n="home.card1Body">No timers, no lost lives. Settle into warm rooms with squishy cats at your own slow pace.</p>
+            <h3 data-i18n="home.card1Title">No Pressure, Pure Joy</h3>
+            <p data-i18n="home.card1Body">No timers and no pressure to rush through a board. Enjoy every puzzle calmly and play at your own pace.</p>
           </article>
 
           <article class="highlight-card">
-            <h3 data-i18n="home.card2Title">Simple, Effortless Play</h3>
-            <p data-i18n="home.card2Body">Just tap, drag, and drop. Easy to pick up in seconds and cozy to play one-handed.</p>
+            <h3 data-i18n="home.card2Title">Simple and Playful</h3>
+            <p data-i18n="home.card2Body">Just tap, slide, and place each cat where it belongs. Simple controls let anyone jump right in and enjoy the fun.</p>
           </article>
 
           <article class="highlight-card">
-            <h3 data-i18n="home.card3Title">Play Offline Anytime</h3>
-            <p data-i18n="home.card3Body">No Wi-Fi and no sign-up needed. Ready whenever you want a calm break anywhere.</p>
+            <h3 data-i18n="home.card3Title">Play Anytime, Offline</h3>
+            <p data-i18n="home.card3Body">No internet connection required to play. Nekomino is always ready to keep you company, anywhere and anytime.</p>
           </article>
         </div>
       </div>
@@ -157,33 +160,53 @@
         </div>
 
         <div class="showcase-copy">
-          <p class="showcase-eyebrow" data-i18n="home.showcaseEyebrow">How to play</p>
-          <h2 id="showcase-heading" class="showcase-heading" data-i18n="home.showcaseHeading">Simple, squishy, endlessly cozy</h2>
-          <p class="showcase-lead" data-i18n="home.showcaseLead">See how each puzzle flows: rotate a cat, drag to feel the soft jiggle, and tuck it right where it belongs.</p>
+          <p class="showcase-eyebrow" data-i18n="home.showcaseEyebrow">How to Play</p>
+          <h2 id="showcase-heading" class="showcase-heading" data-i18n="home.showcaseHeading">Simple, Playful, and Full of Charm</h2>
+          <p class="showcase-lead" data-i18n="home.showcaseLead">Every puzzle brings its own cozy spark! Rotate, slide, and tuck adorable cats until each one fits just right. Enjoy clever moments with zero rush.</p>
 
           <ul class="showcase-cues">
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--honey" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue1Title">Fit every cat in its spot</h3>
-                <p data-i18n="home.cue1Body">Rotate and slide each sleepy cat into matching spaces until the whole board fits snug.</p>
+                <h3 data-i18n="home.cue1Title">Fit Every Cat in Its Spot</h3>
+                <p data-i18n="home.cue1Body">Arrange each cat into the open space. Rotate and slide until every cat finds its snug spot.</p>
               </div>
             </li>
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--mint" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue2Title">Tackle clever challenges</h3>
-                <p data-i18n="home.cue2Body">Work around yarn obstacles and tricky shapes to find the cleanest layout.</p>
+                <h3 data-i18n="home.cue2Title">Take On Clever Puzzles</h3>
+                <p data-i18n="home.cue2Body">Find the neatest way to solve each board. Work around unique cat shapes, yarn ball obstacles, and fresh challenges.</p>
               </div>
             </li>
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--honey" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue3Title">Explore fresh cozy stages</h3>
-                <p data-i18n="home.cue3Body">Unlock handcrafted stages with new board layouts and warm spaces as you go.</p>
+                <h3 data-i18n="home.cue3Title">Explore Plenty of Levels</h3>
+                <p data-i18n="home.cue3Body">Discover varied levels with fresh layouts and puzzle twists. Something new and charming waits in every stage.</p>
               </div>
             </li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="honey-rule" aria-hidden="true"></div>
+
+    <section class="closing-cta" aria-labelledby="closing-cta-heading">
+      <div class="container">
+        <div class="closing-cta-card">
+          <h2 id="closing-cta-heading" class="closing-cta-heading" data-i18n="home.closingHeading">Time to Unwind with Nekomino!</h2>
+          <p class="closing-cta-body" data-i18n="home.closingBody">Leave the busy day behind and enjoy playful puzzles with adorable cats. Download Nekomino and meet your new cozy companions!</p>
+          <a
+            class="cta-primary"
+            href="https://play.google.com/store/apps/details?id=com.withindra.games.nekomino"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download Nekomino on Google Play"
+            data-i18n="home.ctaPlay"
+            data-i18n-aria="home.ctaPlayAria"
+          >Download Now</a>
         </div>
       </div>
     </section>
