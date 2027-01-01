@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nekomino | Cozy Cat Puzzle</title>
-  <meta name="description" content="A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.">
+  <title>Nekomino | Cozy Cat Puzzle Game</title>
+  <meta name="description" content="Take a quiet break with Nekomino, a cozy cat puzzle game with soft sleepy cats, warm sunlit spaces, and gentle stress-free play.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nekomino | Cozy Cat Puzzle">
-  <meta property="og:description" content="A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.">
+  <meta property="og:title" content="Nekomino | Cozy Cat Puzzle Game">
+  <meta property="og:description" content="Take a quiet break with Nekomino, a cozy cat puzzle game with soft sleepy cats, warm sunlit spaces, and gentle stress-free play.">
   <meta property="og:url" content="https://indraone001.github.io/nekomino/">
   <meta property="og:image" content="https://indraone001.github.io/nekomino/assets/feature_graphic.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nekomino | Cozy Cat Puzzle">
-  <meta name="twitter:description" content="A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.">
+  <meta name="twitter:title" content="Nekomino | Cozy Cat Puzzle Game">
+  <meta name="twitter:description" content="Take a quiet break with Nekomino, a cozy cat puzzle game with soft sleepy cats, warm sunlit spaces, and gentle stress-free play.">
   <meta name="twitter:image" content="https://indraone001.github.io/nekomino/assets/feature_graphic.png">
   <meta name="theme-color" content="#FFF7EC">
   <link rel="icon" type="image/png" href="assets/app_icon.png">
@@ -59,8 +59,8 @@
             height="320"
             fetchpriority="high"
           >
-          <h1 id="hero-heading" class="hero-title" data-i18n="home.heroTitle">Fit sleepy cats into every cozy space.</h1>
-          <p class="hero-lead" data-i18n="home.heroLead">A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.</p>
+          <h1 id="hero-heading" class="hero-title" data-i18n="home.heroTitle">A quiet cozy corner with sleepy cats.</h1>
+          <p class="hero-lead" data-i18n="home.heroLead">Take a slow breather from a busy day. Step into warm, sunlit rooms filled with soft sleepy cats and gentle puzzles made to help your mind unwind at your own pace.</p>
           <div class="hero-actions">
             <a
               class="cta-primary"
@@ -108,24 +108,24 @@
 
     <section class="highlights" aria-labelledby="highlights-heading">
       <div class="container">
-        <h2 id="highlights-heading" class="highlights-heading" data-i18n="home.highlightsHeading">What makes it cozy</h2>
+        <h2 id="highlights-heading" class="highlights-heading" data-i18n="home.highlightsHeading">Your relaxing cat puzzle break</h2>
         <div class="highlights-grid">
           <article class="highlight-card highlight-card--flagship">
             <div>
-              <p class="flagship-label" data-i18n="home.card1Label">Core puzzle</p>
-              <h3 data-i18n="home.card1Title">Squishy, Tactile Cat Packing</h3>
+              <p class="flagship-label" data-i18n="home.card1Label">Cozy cat puzzle</p>
+              <h3 data-i18n="home.card1Title">Relaxing Cat Puzzle Without Stress</h3>
             </div>
-            <p data-i18n="home.card1Body">Rotate and drag unique sleeping cat shapes onto handcrafted themed cozy boards. Each cat wiggles and reacts when tucked into place.</p>
+            <p data-i18n="home.card1Body">Unwind with handcrafted cozy spaces and sleepy cats that jiggle softly as you tuck them into place. No countdowns, no harsh penalties, just a calm pace that lets you breathe.</p>
           </article>
 
           <article class="highlight-card">
             <h3 data-i18n="home.card2Title">Gentle Helper Skills</h3>
-            <p data-i18n="home.card2Body">Stuck on a tricky fit? Use Hand to clear a yarn ball, Shuffle to rearrange waiting cats, or a Bean Bag to park one aside.</p>
+            <p data-i18n="home.card2Body">Hit a tricky spot? Use Hand to move a yarn ball, Shuffle to arrange waiting cats, or a Bean Bag to rest one aside.</p>
           </article>
 
           <article class="highlight-card">
-            <h3 data-i18n="home.card3Title">Offline &amp; Private</h3>
-            <p data-i18n="home.card3Body">Play anywhere with no account required. Your level progress, Paw coins, skills, and audio settings stay locally on your device.</p>
+            <h3 data-i18n="home.card3Title">Offline Cat Game, Always Private</h3>
+            <p data-i18n="home.card3Body">Play anywhere without Wi-Fi or an account. Your level progress, Paw coins, skills, and audio settings stay right on your device.</p>
           </article>
         </div>
       </div>
@@ -138,43 +138,59 @@
         <div class="showcase-media">
           <div class="phone-frame">
             <div class="phone-speaker" aria-hidden="true"></div>
-            <img
+            <video
+              id="gameplay-video"
               class="phone-screen"
-              src="assets/gameplay_drag.png"
-              alt="Nekomino gameplay screenshot showing a lifted calico cat mid-drag over valid green snap slots on a patchwork board surrounded by yarn balls, waiting cats, and helper skill buttons."
-              data-i18n-alt="home.showcaseImgAlt"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              poster="assets/gameplay_drag.png"
               width="540"
               height="960"
-              loading="lazy"
+              aria-label="Short looping Nekomino gameplay video showing a cat rotating 90 degrees, dragging across the board with a squishy jiggle over mint snap slots, and dropping snugly into place."
+              data-i18n-aria="home.showcaseVideoAria"
             >
+              <source src="assets/gameplay_loop.webm" type="video/webm">
+              <source src="assets/gameplay_loop.mp4" type="video/mp4">
+              <img src="assets/gameplay_drag.png" alt="Nekomino gameplay preview" data-i18n-alt="home.showcaseImgAlt" width="540" height="960">
+            </video>
           </div>
+          <button
+            type="button"
+            id="video-toggle"
+            class="video-toggle"
+            aria-controls="gameplay-video"
+            aria-pressed="false"
+          >Pause video</button>
         </div>
 
         <div class="showcase-copy">
-          <p class="showcase-eyebrow" data-i18n="home.showcaseEyebrow">Gameplay preview</p>
-          <h2 id="showcase-heading" class="showcase-heading" data-i18n="home.showcaseHeading">See it in motion</h2>
-          <p class="showcase-lead" data-i18n="home.showcaseLead">Pick up any waiting cat, rotate its shape, and slide it over the board until glowing snap slots confirm a cozy fit.</p>
+          <p class="showcase-eyebrow" data-i18n="home.showcaseEyebrow">Gameplay clip</p>
+          <h2 id="showcase-heading" class="showcase-heading" data-i18n="home.showcaseHeading">Watch a cozy fit come together</h2>
+          <p class="showcase-lead" data-i18n="home.showcaseLead">A quick look at how each puzzle feels: turn a sleepy cat to match the gap, glide it across the board with a soft jiggle, and drop it snugly into place.</p>
 
           <ul class="showcase-cues">
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--honey" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue1Title">Pick up &amp; rotate</h3>
-                <p data-i18n="home.cue1Body">Lift any waiting cat and turn it until the outline matches.</p>
+                <h3 data-i18n="home.cue1Title">1. Tap to rotate</h3>
+                <p data-i18n="home.cue1Body">Turn waiting cats 90 degrees until their curl matches the open space.</p>
               </div>
             </li>
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--mint" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue2Title">Snap-ready highlight</h3>
-                <p data-i18n="home.cue2Body">Soft mint tiles light up underneath the moment a fit is valid.</p>
+                <h3 data-i18n="home.cue2Title">2. Drag and feel the jiggle</h3>
+                <p data-i18n="home.cue2Body">Lift and glide each squishy cat over the board while nearby cats peek up and valid slots glow mint.</p>
               </div>
             </li>
             <li class="showcase-cue">
               <span class="cue-marker cue-marker--honey" aria-hidden="true"></span>
               <div class="cue-text">
-                <h3 data-i18n="home.cue3Title">Cozy helper tools</h3>
-                <p data-i18n="home.cue3Body">Clear yarn obstacles with Hand, Shuffle waiting cats, or park one on a Bean Bag.</p>
+                <h3 data-i18n="home.cue3Title">3. Drop to tuck in</h3>
+                <p data-i18n="home.cue3Body">Release on a glowing fit to watch them bounce softly and drift right back to sleep.</p>
               </div>
             </li>
           </ul>

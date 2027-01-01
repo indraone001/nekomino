@@ -17,15 +17,15 @@ Static GitHub Pages website and legal documentation for **Nekomino** (`com.withi
 
 ## Features
 
-- **EN / ID Localization (`site.js`)**: Segmented language toggle in the header on all three pages. Resolves from `?lang=id` / `?lang=en`, then `localStorage` (`nekomino_lang`), defaulting to English. Translates metadata, UI chrome, homepage copy, cat hints, and all 14 legal sections on both legal pages.
-- **Interactive Cat Stage (`index.html` + `site.js`)**: HiDPI `<canvas>` stage porting `HomeSleepingCatStage` mechanics with belly-pivoted breathing, wagging calico tail and shadows, floating sleep puffs, tap/Enter/Space wake hop with sparkles, and pointer drag/rub petting with floating hearts. Respects `prefers-reduced-motion: reduce` and keeps `<noscript>` image fallbacks.
-- **Gameplay Drag Showcase (`index.html`)**: Framed real gameplay screenshot (`assets/gameplay_drag.png`) illustrating picking up, rotating, snap-ready mint highlights, and cozy helper tools.
+- **EN / ID Localization (`site.js`)**: Compact segmented language toggle (`30px` visual height with `44px` vertical tap area) in the header on all three pages. Resolves from `?lang=id` / `?lang=en`, then `localStorage` (`nekomino_lang`), defaulting to English. Translates metadata, UI chrome, homepage copy, cat hints, video controls, and all 14 legal sections on both legal pages.
+- **Frameless Interactive Cat Stage (`index.html` + `site.js`)**: HiDPI `<canvas>` stage blended directly onto the `#FFF7EC` page canvas with belly-pivoted breathing, wagging calico tail and shadows, floating sleep puffs, tap/Enter/Space wake hop with sparkles, and pointer drag/rub petting with floating hearts. Respects `prefers-reduced-motion: reduce` and keeps `<noscript>` image fallbacks.
+- **Looping Gameplay Video Preview (`index.html` + `site.js`)**: Framed silent looping clip (`assets/gameplay_loop.webm` with `assets/gameplay_loop.mp4` fallback and `assets/gameplay_drag.png` poster) showing rotate, jiggle drag over mint snap slots, and drop. Includes a localized Play/Pause toggle and starts paused when `prefers-reduced-motion: reduce` is active.
 
 ## Files
 
-- `index.html`: Landing page with interactive cat stage, board-agnostic highlights, and gameplay showcase
+- `index.html`: Landing page with frameless interactive cat stage, cozy highlights, and looping gameplay video preview
 - `privacy.html`: Privacy Policy (14 sections, EN/ID, mobile-friendly for Android Chrome Custom Tabs)
 - `terms.html`: Terms of Service (14 sections, EN/ID, mobile-friendly for Android Chrome Custom Tabs)
 - `style.css`: Shared responsive stylesheet
-- `site.js`: Vanilla ES6 localization toggle and interactive cat stage canvas
-- `assets/`: App icon, wordmark, rug sprite, cat mood sprites (`sleeping_cat.png`, `awake_cat.png`, `purring_cat.png`), Open Graph graphic, and `gameplay_drag.png`
+- `site.js`: Vanilla ES6 localization toggle, interactive cat stage canvas, and gameplay video controls
+- `assets/`: App icon, wordmark, rug sprite, cat mood sprites (`sleeping_cat.png`, `awake_cat.png`, `purring_cat.png`), Open Graph graphic, `gameplay_drag.png` poster, `gameplay_loop.webm`, and `gameplay_loop.mp4`

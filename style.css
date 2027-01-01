@@ -243,8 +243,9 @@ a:hover {
   display: inline-flex;
   align-items: stretch;
   border: 1px solid var(--border-trim);
-  border-radius: var(--radius-nav);
-  overflow: hidden;
+  border-radius: 9px;
+  min-height: 30px;
+  overflow: visible;
   background-color: var(--bg-pill);
   flex-shrink: 0;
 }
@@ -253,17 +254,32 @@ a:hover {
   appearance: none;
   border: 0;
   margin: 0;
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 0.7rem;
+  min-width: 38px;
+  min-height: 30px;
+  padding: 0 0.55rem;
+  position: relative;
   background-color: var(--bg-pill);
   color: var(--text-ink);
   font-family: var(--font-body);
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1;
   cursor: pointer;
   transition: background-color 140ms ease, color 140ms ease;
+}
+
+.lang-btn::after {
+  content: "";
+  position: absolute;
+  inset: -7px 0;
+}
+
+.lang-btn:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.lang-btn:last-child {
+  border-radius: 0 8px 8px 0;
 }
 
 .lang-btn + .lang-btn {
@@ -285,7 +301,7 @@ a:hover {
 
 .lang-btn:focus-visible {
   outline: 3px solid var(--accent-mint);
-  outline-offset: -3px;
+  outline-offset: 2px;
   position: relative;
   z-index: 1;
 }
@@ -393,7 +409,7 @@ main {
   user-select: none;
 }
 
-/* Hero cozy interactive stage (primary elevated card) */
+/* Hero cozy interactive stage (frameless, blended onto page canvas) */
 .hero-stage-wrap {
   min-width: 0;
   width: 100%;
@@ -410,11 +426,11 @@ main {
   position: relative;
   width: 100%;
   aspect-ratio: 10 / 7;
-  background-color: var(--bg-card);
-  border: 1.5px solid var(--border-trim);
-  border-radius: var(--radius-stage);
-  box-shadow: 0 16px 36px rgba(56, 36, 26, 0.09), 0 4px 10px rgba(56, 36, 26, 0.05);
-  overflow: hidden;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
 }
 
 .stage-canvas {
@@ -423,12 +439,13 @@ main {
   height: 100%;
   cursor: pointer;
   touch-action: none;
-  border-radius: calc(var(--radius-stage) - 2px);
+  border-radius: 20px;
 }
 
 .stage-canvas:focus-visible {
+  border-radius: 20px;
   outline: 3px solid var(--accent-mint);
-  outline-offset: -4px;
+  outline-offset: 4px;
 }
 
 .stage-hint {
@@ -555,7 +572,9 @@ main {
 
 .showcase-media {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
   min-width: 0;
 }
 
@@ -580,10 +599,72 @@ main {
 }
 
 .phone-screen {
+  display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
   border-radius: 22px;
-  display: block;
+  background-color: var(--bg-card);
+}
+
+.video-toggle {
+  appearance: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 36px;
+  padding: 0 1rem;
+  border: 1px solid var(--border-trim);
+  border-radius: 999px;
+  background-color: var(--bg-pill);
+  color: var(--text-ink);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 120ms ease;
+}
+
+.video-toggle::after {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
+}
+
+.video-toggle::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 10px;
+  border-left: 3px solid currentColor;
+  border-right: 3px solid currentColor;
+  flex-shrink: 0;
+}
+
+.video-toggle[aria-pressed="true"]::before {
+  width: 0;
+  height: 0;
+  border-left: 9px solid currentColor;
+  border-right: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+}
+
+.video-toggle:hover {
+  background-color: var(--border-hairline);
+}
+
+.video-toggle:active {
+  transform: translateY(1px);
+}
+
+.video-toggle:focus-visible {
+  outline: 3px solid var(--accent-mint);
+  outline-offset: 2px;
 }
 
 .showcase-copy {
@@ -902,7 +983,8 @@ main {
 
   .site-nav a,
   .cta-primary,
-  .lang-btn {
+  .lang-btn,
+  .video-toggle {
     transition: none;
   }
 }

@@ -39,31 +39,34 @@
         hintPetting: "Purring happily...",
       },
       home: {
-        title: "Nekomino | Cozy Cat Puzzle",
-        description: "A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.",
+        title: "Nekomino | Cozy Cat Puzzle Game",
+        description: "Take a quiet break with Nekomino, a cozy cat puzzle game with soft sleepy cats, warm sunlit spaces, and gentle stress-free play.",
         wordmarkAlt: "Nekomino",
-        heroTitle: "Fit sleepy cats into every cozy space.",
-        heroLead: "A warm, tactile spatial puzzle. Rotate, wiggle, and fit sleepy cats across themed cozy boards with no timers and no pressure.",
+        heroTitle: "A quiet cozy corner with sleepy cats.",
+        heroLead: "Take a slow breather from a busy day. Step into warm, sunlit rooms filled with soft sleepy cats and gentle puzzles made to help your mind unwind at your own pace.",
         ctaPlay: "Google Play",
         ctaSoon: "App Store (Coming Soon)",
-        highlightsHeading: "What makes it cozy",
-        card1Label: "Core puzzle",
-        card1Title: "Squishy, Tactile Cat Packing",
-        card1Body: "Rotate and drag unique sleeping cat shapes onto handcrafted themed cozy boards. Each cat wiggles and reacts when tucked into place.",
+        highlightsHeading: "Your relaxing cat puzzle break",
+        card1Label: "Cozy cat puzzle",
+        card1Title: "Relaxing Cat Puzzle Without Stress",
+        card1Body: "Unwind with handcrafted cozy spaces and sleepy cats that jiggle softly as you tuck them into place. No countdowns, no harsh penalties, just a calm pace that lets you breathe.",
         card2Title: "Gentle Helper Skills",
-        card2Body: "Stuck on a tricky fit? Use Hand to clear a yarn ball, Shuffle to rearrange waiting cats, or a Bean Bag to park one aside.",
-        card3Title: "Offline & Private",
-        card3Body: "Play anywhere with no account required. Your level progress, Paw coins, skills, and audio settings stay locally on your device.",
-        showcaseEyebrow: "Gameplay preview",
-        showcaseHeading: "See it in motion",
-        showcaseLead: "Pick up any waiting cat, rotate its shape, and slide it over the board until glowing snap slots confirm a cozy fit.",
-        showcaseImgAlt: "Nekomino gameplay screenshot showing a lifted calico cat mid-drag over valid green snap slots on a patchwork board surrounded by yarn balls, waiting cats, and helper skill buttons.",
-        cue1Title: "Pick up & rotate",
-        cue1Body: "Lift any waiting cat and turn it until the outline matches.",
-        cue2Title: "Snap-ready highlight",
-        cue2Body: "Soft mint tiles light up underneath the moment a fit is valid.",
-        cue3Title: "Cozy helper tools",
-        cue3Body: "Clear yarn obstacles with Hand, Shuffle waiting cats, or park one on a Bean Bag.",
+        card2Body: "Hit a tricky spot? Use Hand to move a yarn ball, Shuffle to arrange waiting cats, or a Bean Bag to rest one aside.",
+        card3Title: "Offline Cat Game, Always Private",
+        card3Body: "Play anywhere without Wi-Fi or an account. Your level progress, Paw coins, skills, and audio settings stay right on your device.",
+        showcaseEyebrow: "Gameplay clip",
+        showcaseHeading: "Watch a cozy fit come together",
+        showcaseLead: "A quick look at how each puzzle feels: turn a sleepy cat to match the gap, glide it across the board with a soft jiggle, and drop it snugly into place.",
+        showcaseVideoAria: "Short looping Nekomino gameplay video showing a cat rotating 90 degrees, dragging across the board with a squishy jiggle over mint snap slots, and dropping snugly into place.",
+        showcaseImgAlt: "Nekomino gameplay preview",
+        videoPause: "Pause video",
+        videoPlay: "Play video",
+        cue1Title: "1. Tap to rotate",
+        cue1Body: "Turn waiting cats 90 degrees until their curl matches the open space.",
+        cue2Title: "2. Drag and feel the jiggle",
+        cue2Body: "Lift and glide each squishy cat over the board while nearby cats peek up and valid slots glow mint.",
+        cue3Title: "3. Drop to tuck in",
+        cue3Body: "Release on a glowing fit to watch them bounce softly and drift right back to sleep.",
       },
       privacy: {
         title: "Privacy Policy | Nekomino",
@@ -185,31 +188,34 @@
         hintPetting: "Mendengkur senang...",
       },
       home: {
-        title: "Nekomino | Puzzle Kucing Santai",
-        description: "Puzzle ruang yang hangat dan terasa hidup. Putar, geser, dan susun kucing mengantuk di berbagai papan bertema nyaman tanpa batas waktu dan tanpa tekanan.",
+        title: "Nekomino | Game Puzzle Kucing Santai",
+        description: "Rehat sejenak bersama Nekomino, game puzzle kucing santai dengan kucing lucu yang menggemaskan dan suasana hangat tanpa stres.",
         wordmarkAlt: "Nekomino",
-        heroTitle: "Susun kucing mengantuk hingga pas sempurna.",
-        heroLead: "Puzzle ruang yang hangat dan terasa hidup. Putar, geser, dan susun kucing mengantuk di berbagai papan bertema nyaman tanpa batas waktu dan tanpa tekanan.",
+        heroTitle: "Teman santai harimu bersama kucing lucu.",
+        heroLead: "Rehat sejenak dari padatnya hari. Nikmati ruang hangat yang nyaman bersama kucing-kucing lucu yang siap menemani waktu santaimu, tanpa terburu-buru dan tanpa stres.",
         ctaPlay: "Google Play",
         ctaSoon: "App Store (Segera Hadir)",
-        highlightsHeading: "Hal seru di dalamnya",
-        card1Label: "Puzzle inti",
-        card1Title: "Susun Kucing Kenyal & Memuaskan",
-        card1Body: "Putar dan geser berbagai bentuk kucing tidur yang unik ke atas papan bertema nyaman buatan tangan. Setiap kucing bergoyang dan bereaksi saat terpasang pas.",
-        card2Title: "Skill Bantuan Santai",
-        card2Body: "Bingung mencari posisi yang pas? Gunakan Tangan untuk menyingkirkan bola benang, Acak untuk menyusun ulang kucing yang menunggu, atau Bean Bag untuk menyimpan satu kucing sementara.",
-        card3Title: "Offline & Privat",
-        card3Body: "Main di mana saja tanpa perlu membuat akun. Progres level, koin Paw, skill, dan pengaturan suara tetap tersimpan lokal di perangkat kamu.",
-        showcaseEyebrow: "Cuplikan permainan",
-        showcaseHeading: "Intip cara bermain",
-        showcaseLead: "Angkat kucing yang sedang menunggu, putar bentuknya, lalu geser di atas papan sampai petak hijau menyala sebagai tanda posisi yang cocok.",
-        showcaseImgAlt: "Tangkapan layar permainan Nekomino yang memperlihatkan kucing belang tiga sedang diangkat di atas petak hijau valid pada papan kain perca dengan bola benang, antrean kucing, dan tombol skill bantuan.",
-        cue1Title: "Angkat & putar",
-        cue1Body: "Angkat kucing yang menunggu lalu putar hingga bentuknya cocok.",
-        cue2Title: "Sorotan pas otomatis",
-        cue2Body: "Petak hijau lembut menyala begitu posisi kucing sudah cocok.",
-        cue3Title: "Alat bantu santai",
-        cue3Body: "Singkirkan bola benang dengan Tangan, Acak posisi kucing, atau simpan di Bean Bag.",
+        highlightsHeading: "Game puzzle kucing santai untuk waktu rehatmu",
+        card1Label: "Puzzle kucing cozy",
+        card1Title: "Game Puzzle Kucing Santai & Bebas Stres",
+        card1Body: "Lepas penat di berbagai ruang cozy bersama kucing mengantuk yang bergoyang lembut saat ditata. Tanpa hitung mundur dan tanpa penalti, kamu bebas bermain sepelan yang kamu mau.",
+        card2Title: "Bantuan Santai Saat Buntu",
+        card2Body: "Ketemu celah yang sempit? Pakai Tangan untuk angkat bola benang, Acak untuk atur ulang kucing, atau Bean Bag untuk parkir sementara.",
+        card3Title: "Game Kucing Offline & Privat",
+        card3Body: "Main kapan saja tanpa kuota dan tanpa buat akun. Progres level, koin Paw, skill, serta pengaturan audio tersimpan aman di perangkatmu.",
+        showcaseEyebrow: "Cuplikan gameplay",
+        showcaseHeading: "Lihat cara mainnya secara singkat",
+        showcaseLead: "Cuplikan singkat alur bermainnya: putar kucing agar selaras dengan ruang kosong, geser pelan sambil merasakan goyangan kenyalnya, lalu lepaskan hingga pas.",
+        showcaseVideoAria: "Video gameplay Nekomino berulang singkat yang memperlihatkan kucing diputar 90 derajat, digeser di atas papan dengan goyangan kenyal di atas petak hijau valid, lalu dilepas hingga pas.",
+        showcaseImgAlt: "Pratinjau gameplay Nekomino",
+        videoPause: "Jeda video",
+        videoPlay: "Putar video",
+        cue1Title: "1. Ketuk untuk putar",
+        cue1Body: "Putar kucing yang menunggu 90 derajat sampai bentuknya cocok dengan ruang kosong.",
+        cue2Title: "2. Geser dan rasakan jiggle-nya",
+        cue2Body: "Angkat lalu geser kucing kenyal di atas papan sementara kucing lain melirik dan petak yang pas menyala hijau.",
+        cue3Title: "3. Lepas agar langsung pas",
+        cue3Body: "Lepaskan di petak yang menyala untuk melihat kucing memantul lembut lalu kembali tidur pulas.",
       },
       privacy: {
         title: "Kebijakan Privasi | Nekomino",
@@ -362,6 +368,7 @@
 
   let activeLang = resolveInitialLang();
   let catStageController = null;
+  let videoController = null;
 
   function setMetaContent(selector, value) {
     if (!value) {
@@ -426,6 +433,10 @@
 
     if (catStageController) {
       catStageController.syncLocale();
+    }
+
+    if (videoController) {
+      videoController.syncLocale();
     }
   }
 
@@ -1443,9 +1454,79 @@
     return { syncLocale };
   }
 
+  function initGameplayVideo() {
+    const video = document.getElementById("gameplay-video");
+    const toggleBtn = document.getElementById("video-toggle");
+    if (!video || !toggleBtn) {
+      return null;
+    }
+
+    const motionQuery = window.matchMedia
+      ? window.matchMedia("(prefers-reduced-motion: reduce)")
+      : null;
+    let userPaused = false;
+
+    function syncLocale() {
+      const homeDict = I18N[activeLang].home;
+      const isPaused = video.paused;
+      toggleBtn.textContent = isPaused ? homeDict.videoPlay : homeDict.videoPause;
+      toggleBtn.setAttribute("aria-pressed", isPaused ? "true" : "false");
+    }
+
+    function attemptPlay() {
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.then === "function") {
+        playPromise.then(syncLocale).catch(syncLocale);
+      } else {
+        syncLocale();
+      }
+    }
+
+    if (motionQuery && motionQuery.matches) {
+      video.removeAttribute("autoplay");
+      video.pause();
+    } else if (video.paused) {
+      attemptPlay();
+    }
+
+    toggleBtn.addEventListener("click", () => {
+      if (video.paused) {
+        userPaused = false;
+        attemptPlay();
+      } else {
+        userPaused = true;
+        video.pause();
+        syncLocale();
+      }
+    });
+
+    video.addEventListener("play", syncLocale);
+    video.addEventListener("pause", syncLocale);
+
+    if (motionQuery) {
+      const onMotionChange = (e) => {
+        if (e.matches) {
+          video.pause();
+          syncLocale();
+        } else if (!userPaused) {
+          attemptPlay();
+        }
+      };
+      if (typeof motionQuery.addEventListener === "function") {
+        motionQuery.addEventListener("change", onMotionChange);
+      } else if (typeof motionQuery.addListener === "function") {
+        motionQuery.addListener(onMotionChange);
+      }
+    }
+
+    syncLocale();
+    return { syncLocale };
+  }
+
   function boot() {
     initLangToggle();
     catStageController = initCatStage();
+    videoController = initGameplayVideo();
     applyLanguage(activeLang, false);
   }
 
