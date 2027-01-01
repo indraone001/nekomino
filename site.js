@@ -18,7 +18,7 @@
 
   const CAT_AUDIO_ASSETS = {
     meow: "assets/audio/cat_happy_meow.mp3",
-    purr: "assets/audio/cat_snap_purr.mp3",
+    purr: "assets/audio/cat_pet_purr.mp3",
   };
 
   const I18N = {
@@ -480,7 +480,7 @@
     const AWAKE_DURATION_AFTER_TAP = 4.5;
     const AWAKE_DURATION_AFTER_PET = 3.8;
     const PET_IDLE_TIMEOUT = 0.65;
-    const PURR_SFX_THROTTLE_MS = 950;
+    const PURR_SFX_THROTTLE_MS = 1350;
 
     const TAIL_SEGMENTS = 24;
     const TAIL_OMEGA = 2.15;
@@ -552,6 +552,7 @@
       const buffers = Object.create(null);
       const pending = Object.create(null);
       const htmlPool = Object.create(null);
+      const activeSources = Object.create(null);
 
       function ensureContext() {
         if (webAudioBroken || !AudioCtx) {
@@ -593,14 +594,29 @@
         }
       }
 
-      function startBufferSource(ctxRef, buffer) {
+      function startBufferSource(ctxRef, buffer, key) {
+        if (key === "purr" && activeSources.purr) {
+          try {
+            activeSources.purr.stop();
+          } catch {
+            // Ignore stop errors if the source already ended.
+          }
+          delete activeSources.purr;
+        }
         try {
           const source = ctxRef.createBufferSource();
           source.buffer = buffer;
           source.connect(ctxRef.destination);
+          source.onended = () => {
+            if (activeSources[key] === source) {
+              delete activeSources[key];
+            }
+          };
+          activeSources[key] = source;
           source.start(0);
           return true;
         } catch {
+          delete activeSources[key];
           return false;
         }
       }
@@ -647,13 +663,13 @@
           return;
         }
         if (buffers[key]) {
-          if (!startBufferSource(ctxRef, buffers[key])) {
+          if (!startBufferSource(ctxRef, buffers[key], key)) {
             playHtmlFallback(key);
           }
           return;
         }
         loadBuffer(key, ctxRef).then((decoded) => {
-          if (decoded && startBufferSource(ctxRef, decoded)) {
+          if (decoded && startBufferSource(ctxRef, decoded, key)) {
             return;
           }
           playHtmlFallback(key);
