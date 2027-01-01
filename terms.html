@@ -12,9 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<body data-page="terms">
+  <a class="skip-link" href="#main-content" data-i18n="common.skip">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner header-inner--legal">
@@ -22,11 +23,17 @@
         <img class="brand-icon" src="assets/app_icon.png" alt="" width="36" height="36">
         <span>Nekomino</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="./">Home</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="mailto:deri.support@icloud.com">Support</a>
-      </nav>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary" data-i18n-aria="common.navAria">
+          <a href="./" data-i18n="common.navHome">Home</a>
+          <a href="privacy.html" data-i18n="common.navPrivacy">Privacy</a>
+          <a href="mailto:deri.support@icloud.com" data-i18n="common.navSupport">Support</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="common.langGroup">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -34,100 +41,96 @@
     <div class="legal-shell">
       <article class="legal-doc">
         <header class="legal-header">
-          <h1>Terms of Service</h1>
-          <p class="legal-meta">Nekomino (com.withindra.games.nekomino) &middot; Last Updated: January 1, 2027</p>
-          <nav class="legal-switch" aria-label="Document navigation">
-            <a href="./">Back to Home</a>
-            <a href="privacy.html">Read Privacy Policy</a>
-          </nav>
+          <h1 data-i18n="terms.heading">Terms of Service</h1>
+          <p class="legal-meta" data-i18n="terms.meta">Nekomino (com.withindra.games.nekomino) &middot; Last Updated: January 1, 2027</p>
         </header>
 
         <section class="legal-section">
-          <h2>1. Acceptance of Terms</h2>
-          <p>By downloading, installing, or playing Nekomino ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
+          <h2 data-i18n="terms.s1Title">1. Acceptance of Terms</h2>
+          <p data-i18n="terms.s1P1">By downloading, installing, or playing Nekomino ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
         </section>
 
         <section class="legal-section">
-          <h2>2. Age Requirement</h2>
-          <p>The App is intended for players aged 13 and older. If you are under 18, you must use the App with parental or guardian supervision and permission before making any in-app purchase.</p>
+          <h2 data-i18n="terms.s2Title">2. Age Requirement</h2>
+          <p data-i18n="terms.s2P1">The App is intended for players aged 13 and older. If you are under 18, you must use the App with parental or guardian supervision and permission before making any in-app purchase.</p>
         </section>
 
         <section class="legal-section">
-          <h2>3. Entertainment Purpose &amp; License</h2>
-          <p>Nekomino is provided strictly for personal, non-commercial entertainment. Subject to your compliance with these Terms, WithIndra Games (Deri Indrawan) grants you a limited, non-exclusive, non-transferable, revocable license to download and play the App on devices you own or control.</p>
+          <h2 data-i18n="terms.s3Title">3. Entertainment Purpose &amp; License</h2>
+          <p data-i18n="terms.s3P1">Nekomino is provided strictly for personal, non-commercial entertainment. Subject to your compliance with these Terms, WithIndra Games (Deri Indrawan) grants you a limited, non-exclusive, non-transferable, revocable license to download and play the App on devices you own or control.</p>
         </section>
 
         <section class="legal-section">
-          <h2>4. Virtual Currency, Skills &amp; Daily Bonus</h2>
-          <p>Paw coins, helper skills (such as Hand, Shuffle, and Bean Bag), and other in-game items are virtual items with no real-world monetary value. They cannot be exchanged, sold, or redeemed for cash or goods outside the App.</p>
-          <p>The optional daily bonus relies on your device's local calendar date. We may rebalance virtual item quantities or puzzle rewards in future updates to maintain fair gameplay.</p>
+          <h2 data-i18n="terms.s4Title">4. Virtual Currency, Skills &amp; Daily Bonus</h2>
+          <p data-i18n="terms.s4P1">Paw coins, helper skills (such as Hand, Shuffle, and Bean Bag), and other in-game items are virtual items with no real-world monetary value. They cannot be exchanged, sold, or redeemed for cash or goods outside the App.</p>
+          <p data-i18n="terms.s4P2">The optional daily bonus relies on your device's local calendar date. We may rebalance virtual item quantities or puzzle rewards in future updates to maintain fair gameplay.</p>
         </section>
 
         <section class="legal-section">
-          <h2>5. In-App Purchases &amp; Payments</h2>
-          <p>The App offers optional one-time in-app purchases processed through Google Play or the Apple App Store. There are no recurring subscriptions.</p>
+          <h2 data-i18n="terms.s5Title">5. In-App Purchases &amp; Payments</h2>
+          <p data-i18n="terms.s5P1">The App offers optional one-time in-app purchases processed through Google Play or the Apple App Store. There are no recurring subscriptions.</p>
           <ul>
-            <li>The non-consumable Remove Ads purchase can be restored on the same platform account where it was bought.</li>
-            <li>Consumable Paw coin and helper skill bundles are stored locally on your device and cannot be transferred between platforms.</li>
-            <li>We do not process or store your payment card information.</li>
-            <li>Refunds are handled strictly under the policies of Google Play or the Apple App Store, depending on where the purchase was made.</li>
+            <li data-i18n="terms.s5Li1">The non-consumable Remove Ads purchase can be restored on the same platform account where it was bought.</li>
+            <li data-i18n="terms.s5Li2">Consumable Paw coin and helper skill bundles are stored locally on your device and cannot be transferred between platforms.</li>
+            <li data-i18n="terms.s5Li3">We do not process or store your payment card information.</li>
+            <li data-i18n="terms.s5Li4">Refunds are handled strictly under the policies of Google Play or the Apple App Store, depending on where the purchase was made.</li>
           </ul>
-          <p>Prices may change over time, subject to app store rules.</p>
+          <p data-i18n="terms.s5P2">Prices may change over time, subject to app store rules.</p>
         </section>
 
         <section class="legal-section">
-          <h2>6. Advertising</h2>
-          <p>The App displays third-party advertisements through Google AdMob, including optional rewarded ads and interstitial ads. Optional rewarded ads grant in-game items only after you complete watching them. We are not responsible for the content, accuracy, or privacy practices of third-party advertisements.</p>
+          <h2 data-i18n="terms.s6Title">6. Advertising</h2>
+          <p data-i18n="terms.s6P1">The App displays third-party advertisements through Google AdMob, including optional rewarded ads and interstitial ads. Optional rewarded ads grant in-game items only after you complete watching them. We are not responsible for the content, accuracy, or privacy practices of third-party advertisements.</p>
         </section>
 
         <section class="legal-section">
-          <h2>7. Intellectual Property</h2>
-          <p>All original cat characters, 3D models, puzzle layouts, artwork, wordmarks, icons, audio, animations, and software code in Nekomino are the intellectual property of WithIndra Games (Deri Indrawan). You may not copy, extract, redistribute, sell, or create derivative works from any part of the App without prior written permission.</p>
+          <h2 data-i18n="terms.s7Title">7. Intellectual Property</h2>
+          <p data-i18n="terms.s7P1">All original cat characters, 3D models, puzzle layouts, artwork, wordmarks, icons, audio, animations, and software code in Nekomino are the intellectual property of WithIndra Games (Deri Indrawan). You may not copy, extract, redistribute, sell, or create derivative works from any part of the App without prior written permission.</p>
         </section>
 
         <section class="legal-section">
-          <h2>8. Acceptable Use</h2>
-          <p>You agree not to misuse the App. Specifically, you must not:</p>
+          <h2 data-i18n="terms.s8Title">8. Acceptable Use</h2>
+          <p data-i18n="terms.s8P1">You agree not to misuse the App. Specifically, you must not:</p>
           <ul>
-            <li>Cheat, exploit bugs, or tamper with local save files to bypass purchases or advertising</li>
-            <li>Reverse engineer, decompile, or disassemble the App except where permitted by law</li>
-            <li>Redistribute, repackage, or host modified copies of the App</li>
-            <li>Use the App for any unlawful purpose</li>
+            <li data-i18n="terms.s8Li1">Cheat, exploit bugs, or tamper with local save files to bypass purchases or advertising</li>
+            <li data-i18n="terms.s8Li2">Reverse engineer, decompile, or disassemble the App except where permitted by law</li>
+            <li data-i18n="terms.s8Li3">Redistribute, repackage, or host modified copies of the App</li>
+            <li data-i18n="terms.s8Li4">Use the App for any unlawful purpose</li>
           </ul>
         </section>
 
         <section class="legal-section">
-          <h2>9. Disclaimer of Warranties</h2>
-          <p>The App is provided "as is" and "as available" without warranties of any kind, whether express or implied. We do not guarantee that the App will always be uninterrupted, error-free, or compatible with every device configuration.</p>
+          <h2 data-i18n="terms.s9Title">9. Disclaimer of Warranties</h2>
+          <p data-i18n="terms.s9P1">The App is provided "as is" and "as available" without warranties of any kind, whether express or implied. We do not guarantee that the App will always be uninterrupted, error-free, or compatible with every device configuration.</p>
         </section>
 
         <section class="legal-section">
-          <h2>10. Limitation of Liability</h2>
-          <p>To the maximum extent permitted by applicable law, WithIndra Games (Deri Indrawan) shall not be liable for any indirect, incidental, special, or consequential damages, including loss of local game progress, virtual items, or device issues arising from your use of the App.</p>
+          <h2 data-i18n="terms.s10Title">10. Limitation of Liability</h2>
+          <p data-i18n="terms.s10P1">To the maximum extent permitted by applicable law, WithIndra Games (Deri Indrawan) shall not be liable for any indirect, incidental, special, or consequential damages, including loss of local game progress, virtual items, or device issues arising from your use of the App.</p>
         </section>
 
         <section class="legal-section">
-          <h2>11. Termination</h2>
-          <p>We reserve the right to discontinue the App or suspend your license to use it if you violate these Terms. You may stop using the App at any time by uninstalling it from your device.</p>
+          <h2 data-i18n="terms.s11Title">11. Termination</h2>
+          <p data-i18n="terms.s11P1">We reserve the right to discontinue the App or suspend your license to use it if you violate these Terms. You may stop using the App at any time by uninstalling it from your device.</p>
         </section>
 
         <section class="legal-section">
-          <h2>12. Privacy</h2>
-          <p>Your use of the App is also governed by our Privacy Policy, which explains how advertising, purchases, and local device data are handled.</p>
-          <p><a class="legal-link" href="privacy.html">Read Privacy Policy</a></p>
+          <h2 data-i18n="terms.s12Title">12. Privacy</h2>
+          <p data-i18n="terms.s12P1">Your use of the App is also governed by our Privacy Policy, which explains how advertising, purchases, and local device data are handled.</p>
+          <p><a class="legal-link" href="privacy.html" data-i18n="terms.s12Link">Read Privacy Policy</a></p>
         </section>
 
         <section class="legal-section">
-          <h2>13. Governing Law &amp; Changes to Terms</h2>
-          <p>These Terms are governed by and interpreted in accordance with the applicable laws of your jurisdiction, without regard to conflict-of-law principles.</p>
-          <p>We may update these Terms periodically. Changes take effect when posted on this page with an updated "Last Updated" date. Continued use of the App after changes constitutes acceptance of the revised Terms.</p>
+          <h2 data-i18n="terms.s13Title">13. Governing Law &amp; Changes to Terms</h2>
+          <p data-i18n="terms.s13P1">These Terms are governed by and interpreted in accordance with the applicable laws of your jurisdiction, without regard to conflict-of-law principles.</p>
+          <p data-i18n="terms.s13P2">We may update these Terms periodically. Changes take effect when posted on this page with an updated "Last Updated" date. Continued use of the App after changes constitutes acceptance of the revised Terms.</p>
         </section>
 
         <section class="legal-section">
-          <h2>14. Contact</h2>
-          <p>If you have questions about these Terms of Service, please contact us at:</p>
-          <p class="legal-contact-row"><span>Email:</span><a class="legal-link" href="mailto:deri.support@icloud.com">deri.support@icloud.com</a></p>
-          <p class="legal-footer-note">&copy; 2026&ndash;2027 Nekomino by WithIndra Games. All rights reserved.</p>
+          <h2 data-i18n="terms.s14Title">14. Contact</h2>
+          <p data-i18n="terms.s14P1">If you have questions about these Terms of Service, please contact us at:</p>
+          <p class="legal-contact-row"><span data-i18n="terms.s14EmailLabel">Email:</span><a class="legal-link" href="mailto:deri.support@icloud.com">deri.support@icloud.com</a></p>
+          <p class="legal-footer-note" data-i18n="terms.s14Note">&copy; 2026&ndash;2027 Nekomino by WithIndra Games. All rights reserved.</p>
         </section>
       </article>
     </div>
@@ -135,11 +138,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner footer-inner--legal">
-      <p class="footer-copy">&copy; 2026&ndash;2027 Nekomino by WithIndra Games (Deri Indrawan)</p>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="./">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="mailto:deri.support@icloud.com">Support</a>
+      <p class="footer-copy" data-i18n="common.footerCopy">&copy; 2026&ndash;2027 Nekomino by WithIndra Games (Deri Indrawan)</p>
+      <nav class="footer-links" aria-label="Footer" data-i18n-aria="common.footerAria">
+        <a href="./" data-i18n="common.navHome">Home</a>
+        <a href="privacy.html" data-i18n="common.footerPrivacy">Privacy Policy</a>
+        <a href="mailto:deri.support@icloud.com" data-i18n="common.footerSupport">Support</a>
       </nav>
     </div>
   </footer>

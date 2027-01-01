@@ -12,9 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<body data-page="privacy">
+  <a class="skip-link" href="#main-content" data-i18n="common.skip">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner header-inner--legal">
@@ -22,11 +23,17 @@
         <img class="brand-icon" src="assets/app_icon.png" alt="" width="36" height="36">
         <span>Nekomino</span>
       </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="./">Home</a>
-        <a href="terms.html">Terms</a>
-        <a href="mailto:deri.support@icloud.com">Support</a>
-      </nav>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary" data-i18n-aria="common.navAria">
+          <a href="./" data-i18n="common.navHome">Home</a>
+          <a href="terms.html" data-i18n="common.navTerms">Terms</a>
+          <a href="mailto:deri.support@icloud.com" data-i18n="common.navSupport">Support</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="common.langGroup">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -34,102 +41,98 @@
     <div class="legal-shell">
       <article class="legal-doc">
         <header class="legal-header">
-          <h1>Privacy Policy</h1>
-          <p class="legal-meta">Nekomino (com.withindra.games.nekomino) &middot; Last Updated: January 1, 2027</p>
-          <nav class="legal-switch" aria-label="Document navigation">
-            <a href="./">Back to Home</a>
-            <a href="terms.html">Read Terms of Service</a>
-          </nav>
+          <h1 data-i18n="privacy.heading">Privacy Policy</h1>
+          <p class="legal-meta" data-i18n="privacy.meta">Nekomino (com.withindra.games.nekomino) &middot; Last Updated: January 1, 2027</p>
         </header>
 
         <section class="legal-section">
-          <h2>1. Introduction</h2>
-          <p>This Privacy Policy explains how Nekomino ("the App", "we", "our", or "us"), published by WithIndra Games (Deri Indrawan), collects, uses, and protects information when you play the App.</p>
-          <p>Nekomino is a cozy spatial puzzle game provided for entertainment. It does not require user account registration or sign-in.</p>
+          <h2 data-i18n="privacy.s1Title">1. Introduction</h2>
+          <p data-i18n="privacy.s1P1">This Privacy Policy explains how Nekomino ("the App", "we", "our", or "us"), published by WithIndra Games (Deri Indrawan), collects, uses, and protects information when you play the App.</p>
+          <p data-i18n="privacy.s1P2">Nekomino is a cozy spatial puzzle game provided for entertainment. It does not require user account registration or sign-in.</p>
         </section>
 
         <section class="legal-section">
-          <h2>2. Information We Collect</h2>
-          <p>We do not operate servers that store your personal profile. When you play the App, third-party platform and advertising SDKs may automatically collect certain technical information, including:</p>
+          <h2 data-i18n="privacy.s2Title">2. Information We Collect</h2>
+          <p data-i18n="privacy.s2P1">We do not operate servers that store your personal profile. When you play the App, third-party platform and advertising SDKs may automatically collect certain technical information, including:</p>
           <ul>
-            <li>Device information (such as device model and operating system version)</li>
-            <li>Anonymous usage data and gameplay diagnostics</li>
-            <li>Crash reports and performance diagnostics</li>
-            <li>Advertising identifiers (such as Google Advertising ID or Apple Identifier for Advertising)</li>
+            <li data-i18n="privacy.s2Li1">Device information (such as device model and operating system version)</li>
+            <li data-i18n="privacy.s2Li2">Anonymous usage data and gameplay diagnostics</li>
+            <li data-i18n="privacy.s2Li3">Crash reports and performance diagnostics</li>
+            <li data-i18n="privacy.s2Li4">Advertising identifiers (such as Google Advertising ID or Apple Identifier for Advertising)</li>
           </ul>
-          <p>We do not collect your name, email address, phone number, or precise location.</p>
+          <p data-i18n="privacy.s2P2">We do not collect your name, email address, phone number, or precise location.</p>
         </section>
 
         <section class="legal-section">
-          <h2>3. Advertising and Third-Party Services</h2>
-          <p>The App uses Google AdMob to display advertisements (such as optional rewarded ads and interstitial ads). For players in the European Economic Area (EEA) and the United Kingdom (UK), the App uses Google User Messaging Platform (UMP) to collect and manage advertising consent choices before loading personalized ads.</p>
-          <p>These services may collect advertising identifiers, device information, and usage data to deliver personalized or non-personalized ads depending on your consent settings and platform permissions.</p>
-          <p>To learn more about how Google processes data, visit Google's Privacy Policy:</p>
+          <h2 data-i18n="privacy.s3Title">3. Advertising and Third-Party Services</h2>
+          <p data-i18n="privacy.s3P1">The App uses Google AdMob to display advertisements (such as optional rewarded ads and interstitial ads). For players in the European Economic Area (EEA) and the United Kingdom (UK), the App uses Google UMP (User Messaging Platform) to collect and manage advertising consent choices before loading personalized ads.</p>
+          <p data-i18n="privacy.s3P2">These services may collect advertising identifiers, device information, and usage data to deliver personalized or non-personalized ads depending on your consent settings and platform permissions.</p>
+          <p data-i18n="privacy.s3P3">To learn more about how Google processes data, visit Google's Privacy Policy:</p>
           <p><a class="legal-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
         </section>
 
         <section class="legal-section">
-          <h2>4. In-App Purchases</h2>
-          <p>The App offers optional one-time in-app purchases, including a non-consumable Remove Ads upgrade and consumable Paw coin or helper skill bundles. There are no recurring subscriptions.</p>
-          <p>All payments are processed securely by Google Play or the Apple App Store. We do not collect, process, or store your payment card details or billing address.</p>
+          <h2 data-i18n="privacy.s4Title">4. In-App Purchases</h2>
+          <p data-i18n="privacy.s4P1">The App offers optional one-time in-app purchases, including a non-consumable Remove Ads upgrade and consumable Paw coin or helper skill bundles. There are no recurring subscriptions.</p>
+          <p data-i18n="privacy.s4P2">All payments are processed securely by Google Play or the Apple App Store. We do not collect, process, or store your payment card details or billing address.</p>
         </section>
 
         <section class="legal-section">
-          <h2>5. Local Game Data</h2>
-          <p>Your level progress, Paw coins, helper skills, daily bonus calendar date, Remove Ads status, and audio settings are stored locally on your device. This data is never uploaded to our servers.</p>
+          <h2 data-i18n="privacy.s5Title">5. Local Game Data</h2>
+          <p data-i18n="privacy.s5P1">Your level progress, Paw coins, helper skills, daily bonus calendar date, Remove Ads status, and audio settings are stored locally on your device. This data is never uploaded to our servers.</p>
         </section>
 
         <section class="legal-section">
-          <h2>6. Legal Basis for Processing (EEA/UK Users)</h2>
-          <p>If you are located in the European Economic Area (EEA) or the United Kingdom, processing of technical and advertising data relies on:</p>
+          <h2 data-i18n="privacy.s6Title">6. Legal Basis for Processing (EEA/UK Users)</h2>
+          <p data-i18n="privacy.s6P1">If you are located in the European Economic Area (EEA) or the United Kingdom, processing of technical and advertising data relies on:</p>
           <ul>
-            <li>Legitimate interests (maintaining app stability, performance, and basic functionality)</li>
-            <li>User consent (for personalized advertising, requested through Google UMP where required)</li>
-            <li>Compliance with legal obligations</li>
+            <li data-i18n="privacy.s6Li1">Legitimate interests (maintaining app stability, performance, and basic functionality)</li>
+            <li data-i18n="privacy.s6Li2">User consent (for personalized advertising, requested through Google UMP where required)</li>
+            <li data-i18n="privacy.s6Li3">Compliance with legal obligations</li>
           </ul>
         </section>
 
         <section class="legal-section">
-          <h2>7. Data Sharing</h2>
-          <p>We do not sell your personal data. Limited anonymous or technical data may be processed by third-party service providers (such as Google AdMob and platform app stores) solely to deliver advertising, crash diagnostics, and purchase processing.</p>
+          <h2 data-i18n="privacy.s7Title">7. Data Sharing</h2>
+          <p data-i18n="privacy.s7P1">We do not sell your personal data. Limited anonymous or technical data may be processed by third-party service providers (such as Google AdMob and platform app stores) solely to deliver advertising, crash diagnostics, and purchase processing.</p>
         </section>
 
         <section class="legal-section">
-          <h2>8. Data Retention</h2>
-          <p>We do not maintain user accounts or cloud player profiles. You can delete your local game progress at any time by clearing the App's storage data or uninstalling the App from your device.</p>
-          <p>Technical data collected by third-party services (such as Google AdMob) is retained according to their respective privacy policies.</p>
+          <h2 data-i18n="privacy.s8Title">8. Data Retention</h2>
+          <p data-i18n="privacy.s8P1">We do not maintain user accounts or cloud player profiles. You can delete your local game progress at any time by clearing the App's storage data or uninstalling the App from your device.</p>
+          <p data-i18n="privacy.s8P2">Technical data collected by third-party services (such as Google AdMob) is retained according to their respective privacy policies.</p>
         </section>
 
         <section class="legal-section">
-          <h2>9. International Data Transfers</h2>
-          <p>Third-party services used by the App may process technical data on servers located outside your country of residence, subject to their applicable data protection safeguards.</p>
+          <h2 data-i18n="privacy.s9Title">9. International Data Transfers</h2>
+          <p data-i18n="privacy.s9P1">Third-party services used by the App may process technical data on servers located outside your country of residence, subject to their applicable data protection safeguards.</p>
         </section>
 
         <section class="legal-section">
-          <h2>10. Children's Privacy</h2>
-          <p>The App is not directed to children under 13 years of age. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to us, please contact us so we can address it promptly.</p>
+          <h2 data-i18n="privacy.s10Title">10. Children's Privacy</h2>
+          <p data-i18n="privacy.s10P1">The App is not directed to children under 13 years of age. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to us, please contact us so we can address it promptly.</p>
         </section>
 
         <section class="legal-section">
-          <h2>11. Data Security</h2>
-          <p>We take reasonable technical and organizational measures to keep the App safe. Because we do not transmit or store personal accounts on our own servers, your game progress stays within your device's app sandbox.</p>
+          <h2 data-i18n="privacy.s11Title">11. Data Security</h2>
+          <p data-i18n="privacy.s11P1">We take reasonable technical and organizational measures to keep the App safe. Because we do not transmit or store personal accounts on our own servers, your game progress stays within your device's app sandbox.</p>
         </section>
 
         <section class="legal-section">
-          <h2>12. Your Rights</h2>
-          <p>Depending on your jurisdiction, you may have rights to access, correct, delete, or restrict the processing of your personal data, or to withdraw advertising consent. You can reset your advertising ID or adjust ad privacy preferences in your device settings. Because we do not maintain personal accounts, requests regarding data held by third-party providers should be directed to those providers directly.</p>
+          <h2 data-i18n="privacy.s12Title">12. Your Rights</h2>
+          <p data-i18n="privacy.s12P1">Depending on your jurisdiction, you may have rights to access, correct, delete, or restrict the processing of your personal data, or to withdraw advertising consent. You can reset your advertising ID or adjust ad privacy preferences in your device settings. Because we do not maintain personal accounts, requests regarding data held by third-party providers should be directed to those providers directly.</p>
         </section>
 
         <section class="legal-section">
-          <h2>13. Changes to This Privacy Policy</h2>
-          <p>We may update this Privacy Policy from time to time to reflect changes in the App or legal requirements. When we do, we will update the "Last Updated" date at the top of this page. Continued use of the App after changes means you accept the updated policy.</p>
+          <h2 data-i18n="privacy.s13Title">13. Changes to This Privacy Policy</h2>
+          <p data-i18n="privacy.s13P1">We may update this Privacy Policy from time to time to reflect changes in the App or legal requirements. When we do, we will update the "Last Updated" date at the top of this page. Continued use of the App after changes means you accept the updated policy.</p>
         </section>
 
         <section class="legal-section">
-          <h2>14. Contact</h2>
-          <p>If you have questions about this Privacy Policy, you can contact us at:</p>
-          <p class="legal-contact-row"><span>Email:</span><a class="legal-link" href="mailto:deri.support@icloud.com">deri.support@icloud.com</a></p>
-          <p class="legal-footer-note">&copy; 2026&ndash;2027 Nekomino by WithIndra Games. All rights reserved.</p>
+          <h2 data-i18n="privacy.s14Title">14. Contact</h2>
+          <p data-i18n="privacy.s14P1">If you have questions about this Privacy Policy, you can contact us at:</p>
+          <p class="legal-contact-row"><span data-i18n="privacy.s14EmailLabel">Email:</span><a class="legal-link" href="mailto:deri.support@icloud.com">deri.support@icloud.com</a></p>
+          <p class="legal-footer-note" data-i18n="privacy.s14Note">&copy; 2026&ndash;2027 Nekomino by WithIndra Games. All rights reserved.</p>
         </section>
       </article>
     </div>
@@ -137,11 +140,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner footer-inner--legal">
-      <p class="footer-copy">&copy; 2026&ndash;2027 Nekomino by WithIndra Games (Deri Indrawan)</p>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="./">Home</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="mailto:deri.support@icloud.com">Support</a>
+      <p class="footer-copy" data-i18n="common.footerCopy">&copy; 2026&ndash;2027 Nekomino by WithIndra Games (Deri Indrawan)</p>
+      <nav class="footer-links" aria-label="Footer" data-i18n-aria="common.footerAria">
+        <a href="./" data-i18n="common.navHome">Home</a>
+        <a href="terms.html" data-i18n="common.footerTerms">Terms of Service</a>
+        <a href="mailto:deri.support@icloud.com" data-i18n="common.footerSupport">Support</a>
       </nav>
     </div>
   </footer>
