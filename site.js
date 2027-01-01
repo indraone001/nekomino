@@ -32,7 +32,7 @@
         navPrivacy: "Privacy",
         navTerms: "Terms",
         navSupport: "Support",
-        footerCopy: "\u00a9 2026\u20132027 Nekomino by WithIndra Games (Deri Indrawan)",
+        footerCopy: "\u00a9 2027 Nekomino by Deri Indrawan",
         footerPrivacy: "Privacy Policy",
         footerTerms: "Terms of Service",
         footerSupport: "Support",
@@ -45,12 +45,12 @@
       },
       home: {
         title: "Nekomino | Cozy Cat Puzzle Game",
-        description: "Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces.",
+        description: "Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles and adorable cats to recharge your energy for the day ahead.",
         wordmarkAlt: "Nekomino",
         heroTitle: "Find Cozy Moments with Adorable Cats.",
-        heroLead: "Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles, adorable sleepy cats, and cozy spaces that make every moment feel lighter.",
-        ctaPlay: "Download Now",
-        ctaPlayAria: "Download Nekomino on Google Play",
+        heroLead: "Take a breather from a busy day. Nekomino keeps your downtime warm with playful puzzles and adorable cats to recharge your energy for the day ahead.",
+        ctaPlay: "Google Play",
+        ctaPlayAria: "Get Nekomino on Google Play",
         ctaSoon: "App Store \u00b7 Coming Soon",
         highlightsEyebrow: "Made to Unwind",
         highlightsHeading: "Made to Brighten Your Downtime",
@@ -71,16 +71,14 @@
         cue2Body: "Find the neatest way to solve each board. Work around unique cat shapes, yarn ball obstacles, and fresh challenges.",
         cue3Title: "Explore Plenty of Levels",
         cue3Body: "Discover varied levels with fresh layouts and puzzle twists. Something new and charming waits in every stage.",
-        closingHeading: "Time to Unwind with Nekomino!",
-        closingBody: "Leave the busy day behind and enjoy playful puzzles with adorable cats. Download Nekomino and meet your new cozy companions!",
       },
       privacy: {
         title: "Privacy Policy | Nekomino",
-        description: "Privacy Policy for Nekomino (com.withindra.games.nekomino) by WithIndra Games.",
+        description: "Privacy Policy for Nekomino by Deri Indrawan.",
         heading: "Privacy Policy",
-        meta: "Nekomino (com.withindra.games.nekomino) \u00b7 Last Updated: January 1, 2027",
+        meta: "Nekomino \u00b7 Last Updated: January 1, 2027",
         s1Title: "1. Introduction",
-        s1P1: "This Privacy Policy explains how Nekomino (\"the App\", \"we\", \"our\", or \"us\"), published by WithIndra Games (Deri Indrawan), collects, uses, and protects information when you play the App.",
+        s1P1: "This Privacy Policy explains how Nekomino (\"the App\", \"we\", \"our\", or \"us\"), published by Deri Indrawan, collects, uses, and protects information when you play the App.",
         s1P2: "Nekomino is a cozy spatial puzzle game provided for entertainment. It does not require user account registration or sign-in.",
         s2Title: "2. Information We Collect",
         s2P1: "We do not operate servers that store your personal profile. When you play the App, third-party platform and advertising SDKs may automatically collect certain technical information, including:",
@@ -121,19 +119,19 @@
         s14Title: "14. Contact",
         s14P1: "If you have questions about this Privacy Policy, you can contact us at:",
         s14EmailLabel: "Email:",
-        s14Note: "\u00a9 2026\u20132027 Nekomino by WithIndra Games. All rights reserved.",
+        s14Note: "\u00a9 2027 Nekomino by Deri Indrawan. All rights reserved.",
       },
       terms: {
         title: "Terms of Service | Nekomino",
-        description: "Terms of Service for Nekomino (com.withindra.games.nekomino) by WithIndra Games.",
+        description: "Terms of Service for Nekomino by Deri Indrawan.",
         heading: "Terms of Service",
-        meta: "Nekomino (com.withindra.games.nekomino) \u00b7 Last Updated: January 1, 2027",
+        meta: "Nekomino \u00b7 Last Updated: January 1, 2027",
         s1Title: "1. Acceptance of Terms",
         s1P1: "By downloading, installing, or playing Nekomino (\"the App\"), you agree to be bound by these Terms of Service (\"Terms\"). If you do not agree to these Terms, please do not use the App.",
         s2Title: "2. Age Requirement",
         s2P1: "The App is intended for players aged 13 and older. If you are under 18, you must use the App with parental or guardian supervision and permission before making any in-app purchase.",
         s3Title: "3. Entertainment Purpose & License",
-        s3P1: "Nekomino is provided strictly for personal, non-commercial entertainment. Subject to your compliance with these Terms, WithIndra Games (Deri Indrawan) grants you a limited, non-exclusive, non-transferable, revocable license to download and play the App on devices you own or control.",
+        s3P1: "Nekomino is provided strictly for personal, non-commercial entertainment. Subject to your compliance with these Terms, Deri Indrawan grants you a limited, non-exclusive, non-transferable, revocable license to download and play the App on devices you own or control.",
         s4Title: "4. Virtual Currency, Skills & Daily Bonus",
         s4P1: "Paw coins, helper skills (such as Hand, Shuffle, and Bean Bag), and other in-game items are virtual items with no real-world monetary value. They cannot be exchanged, sold, or redeemed for cash or goods outside the App.",
         s4P2: "The optional daily bonus relies on your device's local calendar date. We may rebalance virtual item quantities or puzzle rewards in future updates to maintain fair gameplay.",
@@ -147,7 +145,7 @@
         s6Title: "6. Advertising",
         s6P1: "The App displays third-party advertisements through Google AdMob, including optional rewarded ads and interstitial ads. Optional rewarded ads grant in-game items only after you complete watching them. We are not responsible for the content, accuracy, or privacy practices of third-party advertisements.",
         s7Title: "7. Intellectual Property",
-        s7P1: "All original cat characters, 3D models, puzzle layouts, artwork, wordmarks, icons, audio, animations, and software code in Nekomino are the intellectual property of WithIndra Games (Deri Indrawan). You may not copy, extract, redistribute, sell, or create derivative works from any part of the App without prior written permission.",
+        s7P1: "All original cat characters, 3D models, puzzle layouts, artwork, wordmarks, icons, audio, animations, and software code in Nekomino are the intellectual property of Deri Indrawan. You may not copy, extract, redistribute, sell, or create derivative works from any part of the App without prior written permission.",
         s8Title: "8. Acceptable Use",
         s8P1: "You agree not to misuse the App. Specifically, you must not:",
         s8Li1: "Cheat, exploit bugs, or tamper with local save files to bypass purchases or advertising",
@@ -157,7 +155,7 @@
         s9Title: "9. Disclaimer of Warranties",
         s9P1: "The App is provided \"as is\" and \"as available\" without warranties of any kind, whether express or implied. We do not guarantee that the App will always be uninterrupted, error-free, or compatible with every device configuration.",
         s10Title: "10. Limitation of Liability",
-        s10P1: "To the maximum extent permitted by applicable law, WithIndra Games (Deri Indrawan) shall not be liable for any indirect, incidental, special, or consequential damages, including loss of local game progress, virtual items, or device issues arising from your use of the App.",
+        s10P1: "To the maximum extent permitted by applicable law, Deri Indrawan shall not be liable for any indirect, incidental, special, or consequential damages, including loss of local game progress, virtual items, or device issues arising from your use of the App.",
         s11Title: "11. Termination",
         s11P1: "We reserve the right to discontinue the App or suspend your license to use it if you violate these Terms. You may stop using the App at any time by uninstalling it from your device.",
         s12Title: "12. Privacy",
@@ -169,7 +167,7 @@
         s14Title: "14. Contact",
         s14P1: "If you have questions about these Terms of Service, please contact us at:",
         s14EmailLabel: "Email:",
-        s14Note: "\u00a9 2026\u20132027 Nekomino by WithIndra Games. All rights reserved.",
+        s14Note: "\u00a9 2027 Nekomino by Deri Indrawan. All rights reserved.",
       },
     },
     id: {
@@ -182,7 +180,7 @@
         navPrivacy: "Privasi",
         navTerms: "Ketentuan",
         navSupport: "Bantuan",
-        footerCopy: "\u00a9 2026\u20132027 Nekomino oleh WithIndra Games (Deri Indrawan)",
+        footerCopy: "\u00a9 2027 Nekomino by Deri Indrawan",
         footerPrivacy: "Kebijakan Privasi",
         footerTerms: "Ketentuan Layanan",
         footerSupport: "Bantuan",
@@ -195,12 +193,12 @@
       },
       home: {
         title: "Nekomino | Game Puzzle Kucing Santai",
-        description: "Rehat sejenak dari padatnya hari. Nekomino akan menemani waktu santaimu dengan puzzle seru, kucing-kucing menggemaskan, dan suasana hangat.",
+        description: "Rehat sejenak dari padatnya hari. Nekomino akan menemani waktu santaimu dengan puzzle seru dan kucing-kucing menggemaskan untuk recharge semangatmu agar siap menjalani hari.",
         wordmarkAlt: "Nekomino",
         heroTitle: "Temukan Momen Santai Bersama Kucing Menggemaskan.",
-        heroLead: "Rehat sejenak dari padatnya hari. Nekomino akan menemani waktu santaimu dengan puzzle seru, kucing-kucing menggemaskan, dan suasana hangat yang membuat setiap momen terasa lebih menyenangkan.",
-        ctaPlay: "Unduh Sekarang",
-        ctaPlayAria: "Unduh Nekomino di Google Play",
+        heroLead: "Rehat sejenak dari padatnya hari. Nekomino akan menemani waktu santaimu dengan puzzle seru dan kucing-kucing menggemaskan untuk recharge semangatmu agar siap menjalani hari.",
+        ctaPlay: "Google Play",
+        ctaPlayAria: "Dapatkan Nekomino di Google Play",
         ctaSoon: "App Store \u00b7 Segera Hadir",
         highlightsEyebrow: "Dibuat untuk Bersantai",
         highlightsHeading: "Dibuat untuk Menemani Waktu Santaimu",
@@ -221,16 +219,14 @@
         cue2Body: "Temukan cara terbaik untuk menyelesaikan setiap puzzle. Hadapi berbagai bentuk unik, rintangan benang wol, dan tantangan yang semakin menarik.",
         cue3Title: "Jelajahi Berbagai Level",
         cue3Body: "Temukan beragam level dengan susunan puzzle dan tantangan yang berbeda. Selalu ada keseruan baru yang menantimu di setiap permainan.",
-        closingHeading: "Waktunya Bersantai Bersama Nekomino!",
-        closingBody: "Tinggalkan sejenak kesibukanmu dan nikmati puzzle seru bersama kucing-kucing menggemaskan. Unduh Nekomino dan temukan teman baru untuk menemani waktu santaimu!",
       },
       privacy: {
         title: "Kebijakan Privasi | Nekomino",
-        description: "Kebijakan Privasi untuk Nekomino (com.withindra.games.nekomino) oleh WithIndra Games.",
+        description: "Kebijakan Privasi untuk Nekomino oleh Deri Indrawan.",
         heading: "Kebijakan Privasi",
-        meta: "Nekomino (com.withindra.games.nekomino) \u00b7 Diperbarui Terakhir: 1 Januari 2027",
+        meta: "Nekomino \u00b7 Diperbarui Terakhir: 1 Januari 2027",
         s1Title: "1. Pendahuluan",
-        s1P1: "Kebijakan Privasi ini menjelaskan bagaimana Nekomino (\"Aplikasi\", \"kami\", atau \"milik kami\"), yang diterbitkan oleh WithIndra Games (Deri Indrawan), mengumpulkan, menggunakan, dan melindungi informasi saat kamu memainkan Aplikasi.",
+        s1P1: "Kebijakan Privasi ini menjelaskan bagaimana Nekomino (\"Aplikasi\", \"kami\", atau \"milik kami\"), yang diterbitkan oleh Deri Indrawan, mengumpulkan, menggunakan, dan melindungi informasi saat kamu memainkan Aplikasi.",
         s1P2: "Nekomino adalah game puzzle ruang yang hangat untuk hiburan. Aplikasi ini tidak memerlukan pendaftaran akun pengguna atau login.",
         s2Title: "2. Informasi yang Kami Kumpulkan",
         s2P1: "Kami tidak mengoperasikan server yang menyimpan profil pribadi kamu. Saat kamu memainkan Aplikasi, platform pihak ketiga dan SDK periklanan dapat secara otomatis mengumpulkan informasi teknis tertentu, termasuk:",
@@ -271,19 +267,19 @@
         s14Title: "14. Kontak",
         s14P1: "Jika kamu memiliki pertanyaan mengenai Kebijakan Privasi ini, kamu dapat menghubungi kami melalui:",
         s14EmailLabel: "Email:",
-        s14Note: "\u00a9 2026\u20132027 Nekomino oleh WithIndra Games. Seluruh hak cipta dilindungi.",
+        s14Note: "\u00a9 2027 Nekomino by Deri Indrawan. Seluruh hak cipta dilindungi.",
       },
       terms: {
         title: "Ketentuan Layanan | Nekomino",
-        description: "Ketentuan Layanan untuk Nekomino (com.withindra.games.nekomino) oleh WithIndra Games.",
+        description: "Ketentuan Layanan untuk Nekomino oleh Deri Indrawan.",
         heading: "Ketentuan Layanan",
-        meta: "Nekomino (com.withindra.games.nekomino) \u00b7 Diperbarui Terakhir: 1 Januari 2027",
+        meta: "Nekomino \u00b7 Diperbarui Terakhir: 1 Januari 2027",
         s1Title: "1. Penerimaan Ketentuan",
         s1P1: "Dengan mengunduh, memasang, atau memainkan Nekomino (\"Aplikasi\"), kamu setuju untuk terikat oleh Ketentuan Layanan ini (\"Ketentuan\"). Jika kamu tidak menyetujui Ketentuan ini, mohon jangan gunakan Aplikasi.",
         s2Title: "2. Persyaratan Usia",
         s2P1: "Aplikasi ini ditujukan untuk pemain berusia 13 tahun ke atas. Jika kamu berusia di bawah 18 tahun, kamu harus menggunakan Aplikasi di bawah pengawasan dan izin orang tua atau wali sebelum melakukan pembelian dalam aplikasi.",
         s3Title: "3. Tujuan Hiburan & Lisensi",
-        s3P1: "Nekomino disediakan khusus untuk hiburan pribadi non-komersial. Selama kamu mematuhi Ketentuan ini, WithIndra Games (Deri Indrawan) memberikan lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan dapat dicabut untuk mengunduh dan memainkan Aplikasi pada perangkat yang kamu miliki atau kendalikan.",
+        s3P1: "Nekomino disediakan khusus untuk hiburan pribadi non-komersial. Selama kamu mematuhi Ketentuan ini, Deri Indrawan memberikan lisensi terbatas, non-eksklusif, tidak dapat dipindahtangankan, dan dapat dicabut untuk mengunduh dan memainkan Aplikasi pada perangkat yang kamu miliki atau kendalikan.",
         s4Title: "4. Mata Uang Virtual, Skill & Bonus Harian",
         s4P1: "Koin Paw, skill bantuan (seperti Tangan, Acak, dan Bean Bag), serta item dalam game lainnya adalah item virtual tanpa nilai moneter di dunia nyata. Item tersebut tidak dapat ditukar, dijual, atau diuangkan di luar Aplikasi.",
         s4P2: "Bonus harian opsional bergantung pada tanggal kalender lokal perangkat kamu. Kami dapat menyeimbangkan ulang jumlah item virtual atau hadiah puzzle pada pembaruan mendatang demi menjaga permainan tetap adil.",
@@ -297,7 +293,7 @@
         s6Title: "6. Periklanan",
         s6P1: "Aplikasi menampilkan iklan pihak ketiga melalui Google AdMob, termasuk iklan berhadiah opsional dan iklan interstisial. Iklan berhadiah opsional hanya memberikan item dalam game setelah kamu selesai menontonnya. Kami tidak bertanggung jawab atas konten, akurasi, atau praktik privasi dari iklan pihak ketiga.",
         s7Title: "7. Kekayaan Intelektual",
-        s7P1: "Seluruh karakter kucing orisinal, model 3D, rancangan puzzle, karya seni, wordmark, ikon, audio, animasi, dan kode perangkat lunak dalam Nekomino adalah kekayaan intelektual milik WithIndra Games (Deri Indrawan). Kamu tidak diperbolehkan menyalin, mengekstrak, mendistribusikan ulang, menjual, atau membuat karya turunan dari bagian mana pun Aplikasi tanpa izin tertulis sebelumnya.",
+        s7P1: "Seluruh karakter kucing orisinal, model 3D, rancangan puzzle, karya seni, wordmark, ikon, audio, animasi, dan kode perangkat lunak dalam Nekomino adalah kekayaan intelektual milik Deri Indrawan. Kamu tidak diperbolehkan menyalin, mengekstrak, mendistribusikan ulang, menjual, atau membuat karya turunan dari bagian mana pun Aplikasi tanpa izin tertulis sebelumnya.",
         s8Title: "8. Penggunaan yang Diperbolehkan",
         s8P1: "Kamu setuju untuk tidak menyalahgunakan Aplikasi. Secara khusus, kamu dilarang untuk:",
         s8Li1: "Berbuat curang, memanfaatkan bug, atau memodifikasi berkas simpanan lokal untuk melewati pembelian atau iklan",
@@ -307,7 +303,7 @@
         s9Title: "9. Penafian Jaminan",
         s9P1: "Aplikasi disediakan \"apa adanya\" dan \"sebagaimana tersedia\" tanpa jaminan apa pun, baik tersurat maupun tersirat. Kami tidak menjamin bahwa Aplikasi akan selalu berjalan tanpa gangguan, bebas dari kesalahan, atau kompatibel dengan setiap konfigurasi perangkat.",
         s10Title: "10. Batasan Tanggung Jawab",
-        s10P1: "Sejauh diizinkan oleh hukum yang berlaku, WithIndra Games (Deri Indrawan) tidak bertanggung jawab atas kerugian tidak langsung, insidental, khusus, atau konsekuensial, termasuk hilangnya progres permainan lokal, item virtual, atau kendala perangkat yang timbul akibat penggunaan Aplikasi.",
+        s10P1: "Sejauh diizinkan oleh hukum yang berlaku, Deri Indrawan tidak bertanggung jawab atas kerugian tidak langsung, insidental, khusus, atau konsekuensial, termasuk hilangnya progres permainan lokal, item virtual, atau kendala perangkat yang timbul akibat penggunaan Aplikasi.",
         s11Title: "11. Pengakhiran",
         s11P1: "Kami berhak menghentikan Aplikasi atau menangguhkan lisensi penggunaan kamu jika kamu melanggar Ketentuan ini. Kamu dapat berhenti menggunakan Aplikasi kapan saja dengan mencopot pemasangannya dari perangkat kamu.",
         s12Title: "12. Privasi",
@@ -319,7 +315,7 @@
         s14Title: "14. Kontak",
         s14P1: "Jika kamu memiliki pertanyaan mengenai Ketentuan Layanan ini, silakan hubungi kami melalui:",
         s14EmailLabel: "Email:",
-        s14Note: "\u00a9 2026\u20132027 Nekomino oleh WithIndra Games. Seluruh hak cipta dilindungi.",
+        s14Note: "\u00a9 2027 Nekomino by Deri Indrawan. Seluruh hak cipta dilindungi.",
       },
     },
   };
@@ -1594,12 +1590,50 @@
       return;
     }
 
+    video.muted = true;
+    video.defaultMuted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.setAttribute("muted", "");
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+
     function attemptPlay() {
       const playPromise = video.play();
       if (playPromise && typeof playPromise.catch === "function") {
         playPromise.catch(() => {});
       }
     }
+
+    video.addEventListener("ended", () => {
+      video.currentTime = 0;
+      attemptPlay();
+    });
+
+    video.addEventListener("pause", () => {
+      if (
+        !document.hidden &&
+        (video.ended ||
+          (Number.isFinite(video.duration) &&
+            video.duration > 0 &&
+            video.currentTime >= video.duration - 0.2))
+      ) {
+        video.currentTime = 0;
+        attemptPlay();
+      }
+    });
+
+    video.addEventListener("timeupdate", () => {
+      if (
+        Number.isFinite(video.duration) &&
+        video.duration > 0.5 &&
+        video.currentTime >= video.duration - 0.08 &&
+        !video.seeking
+      ) {
+        video.currentTime = 0;
+        attemptPlay();
+      }
+    });
 
     attemptPlay();
 
@@ -1608,6 +1642,28 @@
         attemptPlay();
       }
     });
+
+    if (typeof IntersectionObserver !== "undefined") {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              attemptPlay();
+            }
+          }
+        },
+        { threshold: 0.1 }
+      );
+      observer.observe(video);
+    }
+
+    const onFirstGesture = () => {
+      document.removeEventListener("pointerdown", onFirstGesture, true);
+      document.removeEventListener("touchstart", onFirstGesture, true);
+      attemptPlay();
+    };
+    document.addEventListener("pointerdown", onFirstGesture, { passive: true, capture: true });
+    document.addEventListener("touchstart", onFirstGesture, { passive: true, capture: true });
   }
 
   function boot() {

@@ -331,13 +331,14 @@ main {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
 }
 
 .hero-wordmark {
   width: min(100%, 340px);
   height: auto;
-  margin-left: 0;
+  margin-inline: auto;
   margin-bottom: -0.25rem;
 }
 
@@ -362,13 +363,22 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 0.75rem;
+}
+
+.store-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  display: block;
 }
 
 .cta-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   min-height: 48px;
   padding: 0.75rem 1.5rem;
   border-radius: var(--radius-cta);
@@ -397,6 +407,7 @@ main {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   min-height: 48px;
   padding: 0.75rem 1.25rem;
   border-radius: var(--radius-cta);
@@ -653,41 +664,6 @@ main {
   line-height: 1.55;
 }
 
-/* Closing CTA band */
-.closing-cta {
-  padding-block: clamp(2.5rem, 5vw, 4rem);
-}
-
-.closing-cta-card {
-  background-color: var(--bg-card);
-  border: 1.5px solid var(--border-trim);
-  border-radius: var(--radius-stage);
-  padding: clamp(1.75rem, 4.5vw, 3rem) clamp(1.25rem, 4vw, 2.5rem);
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.closing-cta-heading {
-  font-size: clamp(1.5rem, 1.18rem + 1.35vw, 2.25rem);
-  font-weight: 700;
-  max-width: 22ch;
-  text-wrap: balance;
-}
-
-.closing-cta-body {
-  margin-top: 0.85rem;
-  max-width: 52ch;
-  color: var(--text-cocoa);
-  font-size: clamp(1.02rem, 0.98rem + 0.2vw, 1.1rem);
-  line-height: 1.62;
-}
-
-.closing-cta-card .cta-primary {
-  margin-top: 1.6rem;
-}
-
 /* Legal pages (designed for comfortable Android Chrome Custom Tabs reading) */
 .legal-main {
   padding-block: clamp(1.25rem, 4vw, 2.75rem) clamp(2.5rem, 5vw, 4rem);
@@ -896,6 +872,19 @@ main {
     gap: 3rem;
   }
 
+  .hero-copy {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .hero-wordmark {
+    margin-inline: 0;
+  }
+
+  .hero-actions {
+    justify-content: flex-start;
+  }
+
   .hero-stage-wrap {
     justify-self: end;
   }
@@ -911,6 +900,30 @@ main {
 
   .showcase-media {
     justify-content: center;
+  }
+}
+
+/* Portrait tablet guard (e.g. iPad Pro 1024x1366): keep hero single-column and centered */
+@media (min-width: 54rem) and (max-width: 68rem) and (orientation: portrait) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-wordmark {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-stage-wrap {
+    justify-self: center;
   }
 }
 
