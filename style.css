@@ -493,7 +493,7 @@ main {
   background-color: var(--detail-honey);
 }
 
-/* Highlights band: 1 wide flagship card + 2 supporting cards */
+/* Highlights band: 3 equal single-column cards */
 .highlights {
   padding-block: clamp(2.25rem, 5vw, 3.75rem) clamp(3rem, 6vw, 4.75rem);
 }
@@ -529,36 +529,7 @@ main {
   max-width: 58ch;
 }
 
-.highlight-card--flagship {
-  border: 1.5px solid var(--border-trim);
-  padding: clamp(1.6rem, 4vw, 2.5rem);
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.85rem 2.25rem;
-  align-items: start;
-}
-
-.flagship-label {
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-cocoa);
-  margin-bottom: 0.4rem;
-}
-
-.highlight-card--flagship h3 {
-  font-size: clamp(1.45rem, 1.2rem + 1.05vw, 2rem);
-  font-weight: 700;
-  max-width: 18ch;
-}
-
-.highlight-card--flagship p {
-  margin-top: 0;
-  font-size: clamp(1.03rem, 0.98rem + 0.25vw, 1.125rem);
-  line-height: 1.65;
-}
-
-/* Gameplay drag screenshot showcase */
+/* Gameplay loop showcase */
 .showcase {
   padding-block: clamp(2.5rem, 5.5vw, 4.25rem) clamp(3rem, 6.5vw, 5rem);
 }
@@ -606,65 +577,6 @@ main {
   object-fit: cover;
   border-radius: 22px;
   background-color: var(--bg-card);
-}
-
-.video-toggle {
-  appearance: none;
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  min-height: 36px;
-  padding: 0 1rem;
-  border: 1px solid var(--border-trim);
-  border-radius: 999px;
-  background-color: var(--bg-pill);
-  color: var(--text-ink);
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1;
-  cursor: pointer;
-  transition: background-color 140ms ease, transform 120ms ease;
-}
-
-.video-toggle::after {
-  content: "";
-  position: absolute;
-  inset: -4px 0;
-}
-
-.video-toggle::before {
-  content: "";
-  display: inline-block;
-  width: 8px;
-  height: 10px;
-  border-left: 3px solid currentColor;
-  border-right: 3px solid currentColor;
-  flex-shrink: 0;
-}
-
-.video-toggle[aria-pressed="true"]::before {
-  width: 0;
-  height: 0;
-  border-left: 9px solid currentColor;
-  border-right: 0;
-  border-top: 5px solid transparent;
-  border-bottom: 5px solid transparent;
-}
-
-.video-toggle:hover {
-  background-color: var(--border-hairline);
-}
-
-.video-toggle:active {
-  transform: translateY(1px);
-}
-
-.video-toggle:focus-visible {
-  outline: 3px solid var(--accent-mint);
-  outline-offset: 2px;
 }
 
 .showcase-copy {
@@ -924,14 +836,6 @@ main {
     font-size: 0.95rem;
   }
 
-  .highlights-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .highlight-card--flagship {
-    grid-column: 1 / -1;
-  }
-
   .footer-inner {
     flex-direction: row;
     flex-wrap: wrap;
@@ -948,7 +852,7 @@ main {
   }
 }
 
-/* Desktop breakpoint: hero pairs copy with cozy stage; flagship splits internally */
+/* Desktop breakpoint: hero pairs copy with cozy stage; highlights form 3 equal columns */
 @media (min-width: 54rem) {
   .hero-grid {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
@@ -959,10 +863,8 @@ main {
     justify-self: end;
   }
 
-  .highlight-card--flagship {
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-    align-items: center;
-    gap: 2.5rem;
+  .highlights-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .showcase-grid {
@@ -983,8 +885,7 @@ main {
 
   .site-nav a,
   .cta-primary,
-  .lang-btn,
-  .video-toggle {
+  .lang-btn {
     transition: none;
   }
 }

@@ -16,6 +16,11 @@
     purring: "assets/purring_cat.png",
   };
 
+  const CAT_AUDIO_ASSETS = {
+    meow: "assets/audio/cat_happy_meow.mp3",
+    purr: "assets/audio/cat_snap_purr.mp3",
+  };
+
   const I18N = {
     en: {
       common: {
@@ -40,33 +45,30 @@
       },
       home: {
         title: "Nekomino | Cozy Cat Puzzle Game",
-        description: "Take a quiet break with Nekomino, a cozy cat puzzle game with soft sleepy cats, warm sunlit spaces, and gentle stress-free play.",
+        description: "Your quiet corner with sleepy cats. A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.",
         wordmarkAlt: "Nekomino",
-        heroTitle: "A quiet cozy corner with sleepy cats.",
-        heroLead: "Take a slow breather from a busy day. Step into warm, sunlit rooms filled with soft sleepy cats and gentle puzzles made to help your mind unwind at your own pace.",
+        heroTitle: "Your quiet corner with sleepy cats.",
+        heroLead: "A soft pause from a noisy day, filled with squishy cats and calm cozy rooms.",
         ctaPlay: "Google Play",
         ctaSoon: "App Store (Coming Soon)",
-        highlightsHeading: "Your relaxing cat puzzle break",
-        card1Label: "Cozy cat puzzle",
-        card1Title: "Relaxing Cat Puzzle Without Stress",
-        card1Body: "Unwind with handcrafted cozy spaces and sleepy cats that jiggle softly as you tuck them into place. No countdowns, no harsh penalties, just a calm pace that lets you breathe.",
-        card2Title: "Gentle Helper Skills",
-        card2Body: "Hit a tricky spot? Use Hand to move a yarn ball, Shuffle to arrange waiting cats, or a Bean Bag to rest one aside.",
-        card3Title: "Offline Cat Game, Always Private",
-        card3Body: "Play anywhere without Wi-Fi or an account. Your level progress, Paw coins, skills, and audio settings stay right on your device.",
-        showcaseEyebrow: "Gameplay clip",
-        showcaseHeading: "Watch a cozy fit come together",
-        showcaseLead: "A quick look at how each puzzle feels: turn a sleepy cat to match the gap, glide it across the board with a soft jiggle, and drop it snugly into place.",
+        highlightsHeading: "Made to unwind",
+        card1Title: "Zero Stress, All Cozy",
+        card1Body: "No timers, no lost lives. Settle into warm rooms with squishy cats at your own slow pace.",
+        card2Title: "Simple, Effortless Play",
+        card2Body: "Just tap, drag, and drop. Easy to pick up in seconds and cozy to play one-handed.",
+        card3Title: "Play Offline Anytime",
+        card3Body: "No Wi-Fi and no sign-up needed. Ready whenever you want a calm break anywhere.",
+        showcaseEyebrow: "How to play",
+        showcaseHeading: "Simple, squishy, endlessly cozy",
+        showcaseLead: "See how each puzzle flows: rotate a cat, drag to feel the soft jiggle, and tuck it right where it belongs.",
         showcaseVideoAria: "Short looping Nekomino gameplay video showing a cat rotating 90 degrees, dragging across the board with a squishy jiggle over mint snap slots, and dropping snugly into place.",
         showcaseImgAlt: "Nekomino gameplay preview",
-        videoPause: "Pause video",
-        videoPlay: "Play video",
-        cue1Title: "1. Tap to rotate",
-        cue1Body: "Turn waiting cats 90 degrees until their curl matches the open space.",
-        cue2Title: "2. Drag and feel the jiggle",
-        cue2Body: "Lift and glide each squishy cat over the board while nearby cats peek up and valid slots glow mint.",
-        cue3Title: "3. Drop to tuck in",
-        cue3Body: "Release on a glowing fit to watch them bounce softly and drift right back to sleep.",
+        cue1Title: "Fit every cat in its spot",
+        cue1Body: "Rotate and slide each sleepy cat into matching spaces until the whole board fits snug.",
+        cue2Title: "Tackle clever challenges",
+        cue2Body: "Work around yarn obstacles and tricky shapes to find the cleanest layout.",
+        cue3Title: "Explore fresh cozy stages",
+        cue3Body: "Unlock handcrafted stages with new board layouts and warm spaces as you go.",
       },
       privacy: {
         title: "Privacy Policy | Nekomino",
@@ -189,33 +191,30 @@
       },
       home: {
         title: "Nekomino | Game Puzzle Kucing Santai",
-        description: "Rehat sejenak bersama Nekomino, game puzzle kucing santai dengan kucing lucu yang menggemaskan dan suasana hangat tanpa stres.",
+        description: "Sudut hangat bersama kucing lucu. Jeda sejenak dari riuhnya hari, ditemani kucing kenyal di ruang penuh ketenangan.",
         wordmarkAlt: "Nekomino",
-        heroTitle: "Teman santai harimu bersama kucing lucu.",
-        heroLead: "Rehat sejenak dari padatnya hari. Nikmati ruang hangat yang nyaman bersama kucing-kucing lucu yang siap menemani waktu santaimu, tanpa terburu-buru dan tanpa stres.",
+        heroTitle: "Sudut hangat bersama kucing lucu.",
+        heroLead: "Jeda sejenak dari riuhnya hari, ditemani kucing kenyal di ruang penuh ketenangan.",
         ctaPlay: "Google Play",
         ctaSoon: "App Store (Segera Hadir)",
-        highlightsHeading: "Game puzzle kucing santai untuk waktu rehatmu",
-        card1Label: "Puzzle kucing cozy",
-        card1Title: "Game Puzzle Kucing Santai & Bebas Stres",
-        card1Body: "Lepas penat di berbagai ruang cozy bersama kucing mengantuk yang bergoyang lembut saat ditata. Tanpa hitung mundur dan tanpa penalti, kamu bebas bermain sepelan yang kamu mau.",
-        card2Title: "Bantuan Santai Saat Buntu",
-        card2Body: "Ketemu celah yang sempit? Pakai Tangan untuk angkat bola benang, Acak untuk atur ulang kucing, atau Bean Bag untuk parkir sementara.",
-        card3Title: "Game Kucing Offline & Privat",
-        card3Body: "Main kapan saja tanpa kuota dan tanpa buat akun. Progres level, koin Paw, skill, serta pengaturan audio tersimpan aman di perangkatmu.",
-        showcaseEyebrow: "Cuplikan gameplay",
-        showcaseHeading: "Lihat cara mainnya secara singkat",
-        showcaseLead: "Cuplikan singkat alur bermainnya: putar kucing agar selaras dengan ruang kosong, geser pelan sambil merasakan goyangan kenyalnya, lalu lepaskan hingga pas.",
+        highlightsHeading: "Kenapa bikin betah?",
+        card1Title: "Santai Tanpa Tekanan",
+        card1Body: "Tidak ada timer, tidak ada nyawa habis. Nikmati ruang cozy dan kucing kenyal sepelan yang kamu mau.",
+        card2Title: "Gameplay Simpel & Ringan",
+        card2Body: "Cukup putar, geser, dan lepas. Langsung paham dalam hitungan detik, seru dimainkan satu tangan.",
+        card3Title: "Bisa Dimainkan Offline",
+        card3Body: "Tanpa internet, tanpa buat akun. Siap menemani di perjalanan, ruang tunggu, atau sebelum tidur.",
+        showcaseEyebrow: "Cara bermain",
+        showcaseHeading: "Simpel, kenyal, dan bikin nagih",
+        showcaseLead: "Lihat sekilas alur mainnya: putar, geser hingga bergoyang kenyal, lalu pas-kan di ruang yang tersedia.",
         showcaseVideoAria: "Video gameplay Nekomino berulang singkat yang memperlihatkan kucing diputar 90 derajat, digeser di atas papan dengan goyangan kenyal di atas petak hijau valid, lalu dilepas hingga pas.",
         showcaseImgAlt: "Pratinjau gameplay Nekomino",
-        videoPause: "Jeda video",
-        videoPlay: "Putar video",
-        cue1Title: "1. Ketuk untuk putar",
-        cue1Body: "Putar kucing yang menunggu 90 derajat sampai bentuknya cocok dengan ruang kosong.",
-        cue2Title: "2. Geser dan rasakan jiggle-nya",
-        cue2Body: "Angkat lalu geser kucing kenyal di atas papan sementara kucing lain melirik dan petak yang pas menyala hijau.",
-        cue3Title: "3. Lepas agar langsung pas",
-        cue3Body: "Lepaskan di petak yang menyala untuk melihat kucing memantul lembut lalu kembali tidur pulas.",
+        cue1Title: "Tempatkan kucing di posisi pas",
+        cue1Body: "Putar dan geser setiap kucing ke ruang yang sesuai hingga seluruh papan terisi rapi.",
+        cue2Title: "Selesaikan beragam tantangan",
+        cue2Body: "Atur strategi di celah sempit, hadapi rintangan bola benang, dan temukan susunan terbaik.",
+        cue3Title: "Jelajahi berbagai stage menarik",
+        cue3Body: "Buka deretan stage dengan tata letak dan suasana cozy baru yang segar di setiap level.",
       },
       privacy: {
         title: "Kebijakan Privasi | Nekomino",
@@ -368,7 +367,6 @@
 
   let activeLang = resolveInitialLang();
   let catStageController = null;
-  let videoController = null;
 
   function setMetaContent(selector, value) {
     if (!value) {
@@ -434,10 +432,6 @@
     if (catStageController) {
       catStageController.syncLocale();
     }
-
-    if (videoController) {
-      videoController.syncLocale();
-    }
   }
 
   function initLangToggle() {
@@ -482,6 +476,7 @@
     const AWAKE_DURATION_AFTER_TAP = 4.5;
     const AWAKE_DURATION_AFTER_PET = 3.8;
     const PET_IDLE_TIMEOUT = 0.65;
+    const PURR_SFX_THROTTLE_MS = 950;
 
     const TAIL_SEGMENTS = 24;
     const TAIL_OMEGA = 2.15;
@@ -541,9 +536,133 @@
     let petTargetLeanX = 0;
     let awakeRemaining = 0;
     let petIdleTimer = 0;
+    let lastPurrSfxMs = -Infinity;
     let heartDistAccum = 0;
     let hearts = [];
     let sparkles = [];
+
+    function createCatAudio() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      let audioCtx = null;
+      let webAudioBroken = !AudioCtx;
+      const buffers = Object.create(null);
+      const pending = Object.create(null);
+      const htmlPool = Object.create(null);
+
+      function ensureContext() {
+        if (webAudioBroken || !AudioCtx) {
+          return null;
+        }
+        if (!audioCtx) {
+          try {
+            audioCtx = new AudioCtx();
+          } catch {
+            webAudioBroken = true;
+            return null;
+          }
+        }
+        if (audioCtx.state === "suspended" && typeof audioCtx.resume === "function") {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      function playHtmlFallback(key) {
+        const src = CAT_AUDIO_ASSETS[key];
+        if (!src || typeof window.Audio !== "function") {
+          return;
+        }
+        let el = htmlPool[key];
+        if (!el) {
+          el = new window.Audio(src);
+          el.preload = "auto";
+          htmlPool[key] = el;
+        }
+        try {
+          el.currentTime = 0;
+        } catch {
+          // Ignore seek errors before metadata loads.
+        }
+        const promise = el.play();
+        if (promise && typeof promise.catch === "function") {
+          promise.catch(() => {});
+        }
+      }
+
+      function startBufferSource(ctxRef, buffer) {
+        try {
+          const source = ctxRef.createBufferSource();
+          source.buffer = buffer;
+          source.connect(ctxRef.destination);
+          source.start(0);
+          return true;
+        } catch {
+          return false;
+        }
+      }
+
+      function loadBuffer(key, ctxRef) {
+        if (buffers[key]) {
+          return Promise.resolve(buffers[key]);
+        }
+        if (pending[key]) {
+          return pending[key];
+        }
+        const src = CAT_AUDIO_ASSETS[key];
+        if (!src || typeof window.fetch !== "function") {
+          return Promise.resolve(null);
+        }
+        pending[key] = window
+          .fetch(src)
+          .then((res) => (res.ok ? res.arrayBuffer() : null))
+          .then((data) => (data ? ctxRef.decodeAudioData(data) : null))
+          .then((decoded) => {
+            if (decoded) {
+              buffers[key] = decoded;
+            }
+            return decoded;
+          })
+          .catch(() => null)
+          .finally(() => {
+            delete pending[key];
+          });
+        return pending[key];
+      }
+
+      function unlock() {
+        ensureContext();
+      }
+
+      function play(key) {
+        if (!CAT_AUDIO_ASSETS[key]) {
+          return;
+        }
+        const ctxRef = ensureContext();
+        if (!ctxRef) {
+          playHtmlFallback(key);
+          return;
+        }
+        if (buffers[key]) {
+          if (!startBufferSource(ctxRef, buffers[key])) {
+            playHtmlFallback(key);
+          }
+          return;
+        }
+        loadBuffer(key, ctxRef).then((decoded) => {
+          if (decoded && startBufferSource(ctxRef, decoded)) {
+            return;
+          }
+          playHtmlFallback(key);
+        });
+      }
+
+      document.addEventListener("pointerdown", unlock, { passive: true, capture: true });
+      document.addEventListener("keydown", unlock, { passive: true, capture: true });
+
+      return { play };
+    }
+
+    const catAudio = createCatAudio();
 
     let pointerActive = false;
     let pointerId = null;
@@ -760,6 +879,7 @@
       awakeRemaining = AWAKE_DURATION_AFTER_TAP;
       petIdleTimer = 0;
       setMood("awake");
+      catAudio.play("meow");
       if (!prefersReduced) {
         wakeBounceT = 0;
         spawnWakeSparkles();
@@ -776,6 +896,12 @@
       petIdleTimer = PET_IDLE_TIMEOUT;
       awakeRemaining = AWAKE_DURATION_AFTER_PET;
       setMood("petting");
+
+      const nowMs = window.performance ? window.performance.now() : Date.now();
+      if (enteredPetting || nowMs - lastPurrSfxMs >= PURR_SFX_THROTTLE_MS) {
+        lastPurrSfxMs = nowMs;
+        catAudio.play("purr");
+      }
 
       const { catRect, scale } = getStageLayout();
       const pos = localPos || artToLocal(DEFAULT_PET_ORIGIN_ART, catRect, scale);
@@ -1456,77 +1582,30 @@
 
   function initGameplayVideo() {
     const video = document.getElementById("gameplay-video");
-    const toggleBtn = document.getElementById("video-toggle");
-    if (!video || !toggleBtn) {
-      return null;
-    }
-
-    const motionQuery = window.matchMedia
-      ? window.matchMedia("(prefers-reduced-motion: reduce)")
-      : null;
-    let userPaused = false;
-
-    function syncLocale() {
-      const homeDict = I18N[activeLang].home;
-      const isPaused = video.paused;
-      toggleBtn.textContent = isPaused ? homeDict.videoPlay : homeDict.videoPause;
-      toggleBtn.setAttribute("aria-pressed", isPaused ? "true" : "false");
+    if (!video) {
+      return;
     }
 
     function attemptPlay() {
       const playPromise = video.play();
-      if (playPromise && typeof playPromise.then === "function") {
-        playPromise.then(syncLocale).catch(syncLocale);
-      } else {
-        syncLocale();
+      if (playPromise && typeof playPromise.catch === "function") {
+        playPromise.catch(() => {});
       }
     }
 
-    if (motionQuery && motionQuery.matches) {
-      video.removeAttribute("autoplay");
-      video.pause();
-    } else if (video.paused) {
-      attemptPlay();
-    }
+    attemptPlay();
 
-    toggleBtn.addEventListener("click", () => {
-      if (video.paused) {
-        userPaused = false;
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) {
         attemptPlay();
-      } else {
-        userPaused = true;
-        video.pause();
-        syncLocale();
       }
     });
-
-    video.addEventListener("play", syncLocale);
-    video.addEventListener("pause", syncLocale);
-
-    if (motionQuery) {
-      const onMotionChange = (e) => {
-        if (e.matches) {
-          video.pause();
-          syncLocale();
-        } else if (!userPaused) {
-          attemptPlay();
-        }
-      };
-      if (typeof motionQuery.addEventListener === "function") {
-        motionQuery.addEventListener("change", onMotionChange);
-      } else if (typeof motionQuery.addListener === "function") {
-        motionQuery.addListener(onMotionChange);
-      }
-    }
-
-    syncLocale();
-    return { syncLocale };
   }
 
   function boot() {
     initLangToggle();
     catStageController = initCatStage();
-    videoController = initGameplayVideo();
+    initGameplayVideo();
     applyLanguage(activeLang, false);
   }
 
